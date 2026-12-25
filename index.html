@@ -11,12 +11,12 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sami & Sons">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
 <style>
-@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(vendor/manrope-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(vendor/manrope-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(vendor/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(manrope-latin-800-normal.woff2) format("woff2")}
 .scanbox{position:relative;overflow:hidden;border-radius:12px;margin-top:10px;background:#000}.scanbox video{display:block;border-radius:0}.sframe{position:absolute;inset:18% 8%;border:3px solid #3cc5ad;border-radius:14px;box-shadow:0 0 0 999px rgba(0,0,0,.4);pointer-events:none}.laser{position:absolute;left:10%;right:10%;height:2px;background:#ff3b30;top:25%;animation:ls 1.6s ease-in-out infinite alternate;pointer-events:none}@keyframes ls{to{top:75%}}
 #printarea{display:none}
 @media print{html,body{height:auto;background:#fff}#app,#modal,.toast,#cam{display:none!important}#printarea{display:block;color:#000;margin:0 auto}}
@@ -134,8 +134,8 @@ h1{font-size:26px}
 .ist{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px}.ist.in{background:var(--p2)}.ist.low{background:var(--acc);color:#1d2160}.ist.out{background:var(--bad);color:var(--card)}
 </style>
 <script src="config.js"></script>
-<script src="vendor/supabase.js"></script>
-<script src="vendor/zxing.min.js" defer></script>
+<script src="supabase.js"></script>
+<script src="zxing.min.js" defer></script>
 </head>
 <body>
 <div id="app"><header class="brand"><button onclick="openMenu()" aria-label="Menu" style="border:0;background:none;padding:0;display:flex;cursor:pointer"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#2a2ab8"/><text x="20" y="26" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="15" fill="#dde84e">S&amp;S</text><g fill="#dde84e"><circle cx="14" cy="33" r="1.8"/><circle cx="20" cy="33" r="1.8"/><circle cx="26" cy="33" r="1.8"/></g></svg></button><b>Sami &amp; Sons</b><span id="shopname"></span><small id="sync" class="mute"></small></header><main id="main"></main><nav id="nav"></nav></div>

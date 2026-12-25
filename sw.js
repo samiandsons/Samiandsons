@@ -1,5 +1,5 @@
-const V='sami-pos-v43-scanonce';
-const FILES=['./','index.html','manifest.json','config.js','vendor/supabase.js','vendor/zxing.min.js','vendor/manrope-latin-400-normal.woff2','vendor/manrope-latin-600-normal.woff2','vendor/manrope-latin-800-normal.woff2','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
+const V='sami-pos-v44-flat';
+const FILES=['./','index.html','manifest.json','config.js','supabase.js','zxing.min.js','manrope-latin-400-normal.woff2','manrope-latin-600-normal.woff2','manrope-latin-800-normal.woff2','icon-192.png','icon-512.png','maskable-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
