@@ -11,12 +11,12 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sami & Sons">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
 <style>
-@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(manrope-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(manrope-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(vendor/manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(vendor/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(vendor/manrope-latin-800-normal.woff2) format("woff2")}
 .scanbox{position:relative;overflow:hidden;border-radius:12px;margin-top:10px;background:#000}.scanbox video{display:block;border-radius:0}.sframe{position:absolute;inset:18% 8%;border:3px solid #3cc5ad;border-radius:14px;box-shadow:0 0 0 999px rgba(0,0,0,.4);pointer-events:none}.laser{position:absolute;left:10%;right:10%;height:2px;background:#ff3b30;top:25%;animation:ls 1.6s ease-in-out infinite alternate;pointer-events:none}@keyframes ls{to{top:75%}}
 #printarea{display:none}
 @media print{html,body{height:auto;background:#fff}#app,#modal,.toast,#cam{display:none!important}#printarea{display:block;color:#000;margin:0 auto}}
@@ -38,7 +38,7 @@ h1{font-size:22px;margin:0 0 2px;font-weight:800}h2{font-size:17px;margin:18px 0
 .big{font-size:24px;font-weight:800}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 10px;text-align:center;font-weight:600;cursor:pointer;font-size:15px;color:var(--ink)}
 .tile b{display:block;font-size:26px;margin-bottom:4px}
-button,input,select,textarea{font:inherit;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}input,select,textarea{font-size:16px}
 input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:4px 0 10px}
 label{font-size:12px;color:var(--mute);font-weight:600}
 .btn{background:var(--brand);color:var(--brand-ink);border:0;border-radius:10px;padding:12px 16px;font-weight:700;cursor:pointer;width:100%}
@@ -126,19 +126,6 @@ h1{font-size:26px}
 .modal{align-items:center}.sheet{max-width:720px;border-radius:18px;max-height:90%}
 .fab{display:none}.toast{bottom:30px}
 }
-.lbv{background:#fff;display:inline-block;border:1px dashed var(--mute);margin:2px;vertical-align:top;max-width:100%}.lbv svg{display:block;max-width:100%;height:auto}
-.lbpg{break-after:page;page-break-after:always;overflow:hidden}.lbpg:last-child{break-after:auto;page-break-after:auto}.lbc{outline:.1mm dashed #bbb}
-.lbx .card>svg{border:1px solid var(--line)}.lbx .card input{margin-bottom:8px}.lbx .row{gap:8px;margin:4px 0}.lbpill{display:flex;align-items:center;gap:6px;min-width:0}.lbpill input{width:64px}
-.lbpre{display:flex;flex-wrap:wrap;gap:8px}.lbpre button,.lbic{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:6px 14px}.lbic{border-radius:8px;margin-left:6px;font-size:20px;padding:2px 10px}.lbx .lbpre button.on,.lbx .lbic.on{background:var(--brand);color:#fff}.lbx>.btn,.lbx .qty button{background:var(--brand);color:#fff}
-.lbfull{position:fixed;inset:0;z-index:8;background:var(--bg);display:flex;flex-direction:column;max-width:560px;margin:auto}
-.lbfull button{background:none;border:0;color:var(--ink);cursor:pointer}.lbhead{display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 6px) 10px 6px;background:var(--card)}.lbhead div{flex:1;text-align:center}.lbhead small{display:block}.lbhead button{font-size:18px}
-.lbstage{flex:1;min-height:120px;overflow:auto;padding:4px 20px;background:#ddd;color:#555}#lbed{touch-action:none;line-height:0}
-.lbrx,.lbry{position:relative;font:9px sans-serif}.lbrx{height:16px;background:repeating-linear-gradient(90deg,#888 0 1px,transparent 1px var(--s)) bottom/100% 5px no-repeat}.lbry{position:absolute;right:100%;width:16px;background:repeating-linear-gradient(#888 0 1px,transparent 1px var(--s)) right/5px 100% no-repeat}.lbrx i,.lbry i{position:absolute;font-style:normal}.lbrx i{left:var(--p)}.lbry i{top:var(--p)}
-.lbsel{display:flex;gap:4px;padding:4px 8px;background:var(--card)}.lbsel textarea{flex:1;min-width:0;margin:0}.lbsel button{font-size:17px;padding:4px 8px}
-.lbbar{display:flex;overflow-x:auto;background:var(--card);border-bottom:1px solid var(--line)}.lbbar button{flex:0 0 68px;font-size:11px;padding:6px 0}.lbbar span{display:block;font-size:18px}.lbfull .on{color:var(--brand);font-weight:700}
-.lbgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px;background:var(--card)}.lbgrid button,.lbfoot button{font-size:11px}.lbgrid span{display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin:0 auto 2px;border-radius:50%;background:var(--brand);color:#fff;font-size:17px}
-.lbfoot{display:flex;justify-content:space-around;align-items:center;padding:4px 0 calc(env(safe-area-inset-bottom,0px) + 4px);background:var(--card);border-top:6px solid var(--line)}.lbfoot span{display:block;font-size:20px}.lbfull .lbprint{width:52px;height:52px;border-radius:50%;background:var(--brand);font-size:24px}
-@media(max-height:700px){.lbgrid{grid-template-columns:repeat(6,1fr);gap:4px}}
 .igrid3{grid-template-columns:repeat(3,1fr)!important}.igrid3 .card{padding:10px;overflow-wrap:anywhere}
 .irep{display:flex;justify-content:space-between;align-items:center;border-color:var(--brand);cursor:pointer}
 .imar{text-align:center;background:var(--p2)}.imar .big{font-size:30px;margin:4px 0}
@@ -147,11 +134,11 @@ h1{font-size:26px}
 .ist{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px}.ist.in{background:var(--p2)}.ist.low{background:var(--acc);color:#1d2160}.ist.out{background:var(--bad);color:var(--card)}
 </style>
 <script src="config.js"></script>
-<script src="supabase.js"></script>
-<script src="zxing.min.js" defer></script>
+<script src="vendor/supabase.js"></script>
+<script src="vendor/zxing.min.js" defer></script>
 </head>
 <body>
-<div id="app"><header class="brand"><svg viewBox="0 0 40 40" aria-label="Sami & Sons"><rect width="40" height="40" rx="10" fill="#2a2ab8"/><text x="20" y="26" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="15" fill="#dde84e">S&amp;S</text></svg><b>Sami &amp; Sons</b><span id="shopname"></span><small id="sync" class="mute"></small></header><main id="main"></main><nav id="nav"></nav></div>
+<div id="app"><header class="brand"><button onclick="openMenu()" aria-label="Menu" style="border:0;background:none;padding:0;display:flex;cursor:pointer"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#2a2ab8"/><text x="20" y="26" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="15" fill="#dde84e">S&amp;S</text><g fill="#dde84e"><circle cx="14" cy="33" r="1.8"/><circle cx="20" cy="33" r="1.8"/><circle cx="26" cy="33" r="1.8"/></g></svg></button><b>Sami &amp; Sons</b><span id="shopname"></span><small id="sync" class="mute"></small></header><main id="main"></main><nav id="nav"></nav></div>
 <div id="modal"></div><div id="printarea"></div>
 <script>
 const KEY='sami_pos_v1';
@@ -226,7 +213,6 @@ const IC={home:'<svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10
  settings:'<svg viewBox="0 0 24 24"><path d="M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11M21 18h-1"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>'};
 IC.ret='<svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg>';
 IC.khata='<svg viewBox="0 0 24 24"><path d="M4 4h12a3 3 0 013 3v13H7a3 3 0 01-3-3z"/><path d="M8 9h7M8 13h7"/></svg>';
-IC.label='<svg viewBox="0 0 24 24"><path d="M4 5v14M7 5v14M11 5v14M14 5v14M17 5v14M20 5v14"/></svg>';
 IC.printer='<svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><path d="M6 18H4v-7h16v7h-2"/><path d="M6 14h12v7H6z"/></svg>';
 const ic=k=>`<span class="ic">${IC[k]}</span>`;
 let tab='home',cart=[],q='',range='today',repRange='daily',pay='Cash',disc=0,dmode='amt',rcart=[],rinv='',kpaid=0,kdue='',knote='',kopen=null,kq='',bmode='sell',invQ='',cust='',cph='',autoN='';
@@ -238,21 +224,24 @@ const day0=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x.getTime()};
 function inRange(t,r){const n=day0(Date.now()),d=86400000;
  if(r==='today'||r==='daily')return t>=n;if(r==='yesterday')return t>=n-d&&t<n;
  if(r==='7')return t>=n-6*d;if(r==='month'){const m=new Date();return t>=new Date(m.getFullYear(),m.getMonth(),1).getTime()}return true}
-const profit=a=>a.reduce((s,x)=>s+x.items.reduce((p,i)=>p+(i.price-i.cost)*i.qty,0)-(x.disc||0)-(x.rets||[]).reduce((p,i)=>p+(i.price-(i.disc||0)-i.cost)*i.qty,0),0);
+const profit=a=>a.reduce((s,x)=>s+x.items.reduce((p,i)=>p+(i.price-(i.disc||0)-i.cost)*i.qty,0)-(x.disc||0)-(x.rets||[]).reduce((p,i)=>p+(i.price-(i.disc||0)-i.cost)*i.qty,0),0);
 const sum=a=>a.reduce((s,x)=>s+x.total,0);
 function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),1800)}
-function go(t){invRep=false;invF='all';lbStep=1;sel=[];tab=t;pinOpen=false;render()}
+function openMenu(){if(!user||blocked)return;
+ $('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>Menu</b><button class="btn sm sec" onclick="closeM()">Close</button></div><div class="grid" style="margin-top:12px">${[['history','history','History'],['reports','reports','Reports'],['inventory','inventory','Inventory'],['khata','khata','Khata (Udhaar)'],['ledger','khata','Amanat &amp; Personal'],['finance','reports','Daily Hisab'],['settings','settings','Settings']].map(([t,i,n])=>`<div class="tile" tabindex="0" onclick="closeM();lopen=null;go('${t}')">${ic(i)}${n}</div>`).join('')}</div></div></div>`}
+function go(t){invRep=false;invF='all';tab=t;pinOpen=false;render()}
 function logoEl(){return S.shop.logo?`<img class="logo" src="${S.shop.logo}" alt="">`:`<div class="logo">${esc(S.shop.name.trim()[0]||'S')}</div>`}
 
 function render(){
+ if(user&&cloudOk&&!blocked)prune();
  if(!user||authMode==='reset'){$('shopname').textContent='';$('nav').innerHTML='';$('main').innerHTML=authHtml();return}
  if(blocked){$('shopname').textContent='';$('nav').innerHTML='';$('main').innerHTML=`<div class="card" style="margin-top:20px"><h1>Cannot load your data</h1><p class="mute">${esc(blocked)}</p><p class="mute">Your data is safe in the cloud. Nothing was changed. Check internet, then retry.</p><button class="btn" onclick="loadShop().then(render)">Retry</button></div>`;return}
  const m=$('main');$('shopname').textContent=S.shop.name;
- m.innerHTML=({home,billing,history,reports,inventory,settings,printer,khata,labels})[tab]();
+ m.innerHTML=({home,billing,history,reports,inventory,settings,printer,khata,ledger,finance})[tab]();
  if(tab==='home'&&prSaved('sami_printer_name')&&!prOn())m.insertAdjacentHTML('afterbegin',`<button class="btn sec" style="margin-bottom:10px" onclick="prTap()">Connect printer: ${esc(prSaved('sami_printer_name'))}</button>`);
  const items=[['home',IC.home,'Home'],['history',IC.history,'History'],['reports',IC.reports,'Reports'],['inventory',IC.inventory,'Inventory'],['settings',IC.settings,'Settings']];
  if((tab==='billing'||tab==='history')&&matchMedia('(pointer:fine)').matches&&!$('modal').innerHTML&&document.activeElement===document.body){const e=$(tab==='billing'?'sq':'hs');if(e)e.focus()}
- $('nav').innerHTML=items.map(([k,i,l])=>`<button class="${(tab===k||((tab==='billing'||tab==='khata'||tab==='labels')&&k==='home'))?'on':''}" onclick="go('${k}')"><span>${i}</span>${l}</button>`).join('');
+ $('nav').innerHTML=items.map(([k,i,l])=>`<button class="${(tab===k||((tab==='billing'||tab==='khata'||tab==='ledger'||tab==='finance')&&k==='home'))?'on':''}" onclick="go('${k}')"><span>${i}</span>${l}</button>`).join('');
 }
 function profitBox(a){return profHidden()?'•••••••':money(profit(a))}
 let pinOpen=false;
@@ -270,38 +259,38 @@ function pinRemove(){if(pinOk())pinSet('','PIN removed')}
 async function pinForgot(){const p=$('pin_pw').value;if(!p||!sb||!user){toast('Enter password (internet needed)');return}
  try{const {error}=await sb.auth.signInWithPassword({email:user.email,password:p});if(error){toast('Wrong password');return}pinSet('','PIN removed. Set a new one')}catch(e){toast('No internet')}}
 function home(){
- const t=S.sales.filter(x=>inRange(x.ts,'today')),low=S.products.filter(p=>p.stock<=3);
+ const t=S.sales.filter(x=>inRange(x.ts,'today'));
  return `<button class="fab" onclick="go('billing')" aria-label="New bill">＋</button><div class="top"><div class="row" style="gap:10px">${logoEl()}<div><b>${esc(S.shop.name)}</b><div class="mute">${new Date().toDateString()}</div></div></div></div>
  <h1>Retail Manager</h1><div class="mute">Works offline · syncs automatically when online</div>
  <div class="card sales" style="margin-top:12px"><div class="row"><div><div class="mute">Today’s sales</div><div class="big">${money(sum(t))}</div></div>
  <div style="text-align:right"><div class="mute">Today’s profit <a href="#" onclick="profTap();return false" style="text-decoration:none">${profHidden()?'Show':'Hide'}</a></div><div class="big" style="font-size:19px">${profitBox(t)}</div></div></div></div>
- <div class="grid"><div class="tile" tabindex="0" onclick="go('billing')">${ic('bill')}New bill</div><div class="tile" tabindex="0" onclick="go('history')">${ic('history')}History</div>
- <div class="tile" tabindex="0" onclick="go('reports')">${ic('reports')}Reports</div><div class="tile" tabindex="0" onclick="go('inventory')">${ic('inventory')}Inventory</div>
- <div class="tile" tabindex="0" onclick="go('khata')">${ic('khata')}Khata (Udhaar)<div class="mute" style="font-weight:400">${ks().reduce((s,k)=>s+Math.max(0,kBal(k)),0)>0?money(ks().reduce((s,k)=>s+Math.max(0,kBal(k)),0))+' pending':'No pending'}</div></div><div class="tile" tabindex="0" onclick="go('labels')">${ic('label')}Barcode labels</div><div class="tile" tabindex="0" onclick="go('printer')">${ic('printer')}Printer<div class="mute" style="font-weight:400">${pr.dev?esc(pr.name):'Not connected'}</div></div><div class="tile" tabindex="0" onclick="go('settings')">${ic('settings')}Settings</div></div>
- ${low.length?`<h2>Low stock</h2>`+low.slice(0,5).map(p=>`<div class="card row"><span>${esc(p.name)}</span><span class="low">${p.stock} left</span></div>`).join(''):''}
+ <div class="grid"><div class="tile" tabindex="0" onclick="go('billing')">${ic('bill')}New bill</div>
+ 
+ <div class="tile" tabindex="0" onclick="go('printer')">${ic('printer')}Printer<div class="mute" style="font-weight:400">${pr.dev?esc(pr.name):'Not connected'}</div></div></div>
  ${S.products.length?'':`<div class="card empty">No products yet. Add your first product in Inventory.<br><br><button class="btn sm" onclick="go('inventory')">Add product</button></div>`}`
 }
 function bFilter(){return q.trim()?S.products.filter(p=>(p.name+' '+(p.barcode||'')).toLowerCase().includes(q.toLowerCase())&&(bmode==='ret'||p.stock>0)).sort((a,b)=>(String(b.barcode||'').toLowerCase()===q.trim().toLowerCase())-(String(a.barcode||'').toLowerCase()===q.trim().toLowerCase())).slice(0,30):[]}
 function billing(){
- const sub=cart.reduce((s,i)=>s+i.price*i.qty,0),rv=rcart.reduce((s,i)=>s+rLine(i),0),tot=sub-discAmt(sub)-rv;
+ const sub=cartSub(),rv=rcart.reduce((s,i)=>s+rLine(i),0),tot=sub-discAmt(sub)-rv;
  return `<div class="top"><h1>New bill</h1><button class="btn sm sec" onclick="cart=[];rcart=[];rinv='';kpaid=0;kdue='';knote='';disc=0;cust='';cph='';autoN='';bmode='sell';go('home')">Close</button></div>
  <div class="bgrid"><div>
  <div class="chips"><div class="chip ${bmode==='sell'?'on':''}" onclick="setBm('sell')">Sale</div><div class="chip ${bmode==='ret'?'on':''}" onclick="setBm('ret')">↩ Return / Exchange item</div></div>
- <div class="scanrow"><input id="sq" placeholder="${bmode==='ret'?'Scan returned item or search':'Search or scan barcode'}" value="${esc(q)}" oninput="q=this.value;billList()" onkeydown="if(event.key==='Enter'){scanCode(this.value,1);event.preventDefault()}"><button class="btn sm" onclick="camScan(scanCode,1)">Scan</button></div>
+ <div class="scanrow"><input id="sq" placeholder="${bmode==='ret'?'Scan returned item or search':'Search or scan barcode'}" value="${esc(q)}" oninput="q=this.value;billList()" onkeydown="if(event.key==='Enter'){scanCode(this.value,1);event.preventDefault()}"><button class="btn sm" onclick="billScan()">Scan</button></div>
  <div id="bl">${billListHtml(bFilter())}</div>
- <h2>Cart</h2>${cart.length?cart.map((i,x)=>`<div class="card row"><div><b>${esc(i.name)}</b>${artLine(S.products.find(p=>p.id===i.id))}<div class="mute">${money(i.price)}</div></div>
- <div class="qty"><button onclick="qty(${x},-1)">−</button><b>${i.qty}</b><button onclick="qty(${x},1)">＋</button></div></div>`).join(''):'<div class="empty">Scan or search a product to add it.</div>'}
+ <h2>Cart</h2>${cart.length?cart.map((i,x)=>`<div class="card row" style="flex-wrap:wrap"><div><b>${esc(i.name)}</b>${artLine(S.products.find(p=>p.id===i.id))}<div class="mute" id="ln${x}">${lineText(i)}</div></div>
+ <div class="qty"><button onclick="qty(${x},-1)">−</button><b>${i.qty}</b><button onclick="qty(${x},1)">＋</button></div>
+ <div style="flex-basis:100%"><label>Discount on this product (per piece)</label><div class="row" style="gap:8px"><input type="number" min="0" style="flex:1;margin:0" value="${i.dv||''}" placeholder="0" oninput="setIdv(${x},this.value)"><div class="chip ${i.dm!=='pct'?'on':''}" onclick="setIdm(${x},'amt')">${esc(S.shop.cur)}</div><div class="chip ${i.dm==='pct'?'on':''}" onclick="setIdm(${x},'pct')">%</div></div></div></div>`).join(''):'<div class="empty">Scan or search a product to add it.</div>'}
  ${rcart.length?'<h2>Returned items (minus from bill)</h2><label>Original bill # (optional — fills the discount automatically)</label><input type="number" value="'+esc(rinv)+'" placeholder="e.g. 5520" onchange="setRinv(this.value)">'+rcart.map((i,x)=>`<div class="card"><div class="row"><div><b>${esc(i.name)}</b><div class="mute">Minus ${money(i.price-(i.disc||0))} each</div></div><div class="qty"><button onclick="rqty(${x},-1)">−</button><b>${i.qty}</b><button onclick="rqty(${x},1)">＋</button></div></div><div class="row" style="margin-top:8px;gap:8px;align-items:flex-start"><div style="flex:1"><label>Price</label><input type="number" min="0" value="${i.price}" onchange="rcart[${x}].price=+this.value||0;render()"></div><div style="flex:1"><label>Discount given (each)</label><input type="number" min="0" value="${i.disc||0}" onchange="rcart[${x}].disc=Math.min(+this.value||0,rcart[${x}].price);render()"></div></div></div>`).join(''):''}
  </div><div>
- <div class="card"><div class="row"><span>Subtotal</span><b>${money(sub)}</b></div>${rv?`<div class="row" style="margin-top:6px"><span>Returned items</span><b>- ${money(rv)}</b></div>`:''}
+ <div class="card"><div class="row"><span>Subtotal</span><b id="st">${money(sub)}</b></div>${rv?`<div class="row" style="margin-top:6px"><span>Returned items</span><b>- ${money(rv)}</b></div>`:''}
  <label>Customer phone (optional)</label><input id="cp" type="tel" inputmode="tel" value="${esc(cph)}" placeholder="03xx xxxxxxx" oninput="onPhone(this.value)"><div id="ci">${custInfoHtml()}</div>
  <label>Customer name (optional)</label><input id="cn" value="${esc(cust)}" placeholder="e.g. Ahmed Khan" oninput="cust=this.value;kUpd()">
- <label>Discount</label><div class="chips" style="margin-bottom:8px"><div class="chip ${dmode==='amt'?'on':''}" onclick="setDm('amt')">${esc(S.shop.cur)} Amount</div><div class="chip ${dmode==='pct'?'on':''}" onclick="setDm('pct')">% Percent</div></div><input type="number" min="0" ${dmode==='pct'?'max="100"':''} value="${disc||''}" placeholder="${dmode==='pct'?'e.g. 10':'e.g. 500'}" oninput="disc=+this.value||0;billTotal()"><div class="mute" id="dv" style="margin:-4px 0 8px">${dvText(sub)}</div>
+ <label>Discount on total bill</label><div class="chips" style="margin-bottom:8px"><div class="chip ${dmode==='amt'?'on':''}" onclick="setDm('amt')">${esc(S.shop.cur)} Amount</div><div class="chip ${dmode==='pct'?'on':''}" onclick="setDm('pct')">% Percent</div></div><input type="number" min="0" ${dmode==='pct'?'max="100"':''} value="${disc||''}" placeholder="${dmode==='pct'?'e.g. 10':'e.g. 500'}" oninput="disc=+this.value||0;billTotal()"><div class="mute" id="dv" style="margin:-4px 0 8px">${dvText(sub)}</div>
  <label>Payment</label><select onchange="pay=this.value;payChg()">${['Cash','Card','Bank transfer','Easypaisa / JazzCash','Udhaar (Khata)'].map(p=>`<option ${p===pay?'selected':''}>${p}</option>`).join('')}</select>${pay==='Udhaar (Khata)'?kPanel(tot):''}
  <div class="row"><span id="btl">${tot<0?'Refund to customer':'Total'}</span><span class="big" id="bt">${money(Math.abs(tot))}</span></div></div>
  <button class="btn" onclick="checkout()" ${cart.length||rcart.length?'':'disabled'}>Complete bill</button></div></div>`
 }
-function billListHtml(l){return l.length?l.map(p=>`<div class="card row" style="cursor:pointer;padding:10px 14px" onclick="${bmode==='ret'?'addRet':'addCart'}('${p.id}')"><div><b>${esc(p.name)}</b>${artLine(p)}<div class="mute">Stock ${p.stock}</div></div><b>${money(p.sell)}</b></div>`).join(''):(q.trim()?'<div class="empty">No matching product.</div>':'')}
+function billListHtml(l){return l.length?firstOfGroup(l).map(p=>p.group&&gOf(p.id).length>1?`<div class="card row" style="cursor:pointer;padding:10px 14px" onclick="pick('${p.id}')"><div><b>${esc(p.group)}</b>${artLine(p)}<div class="mute">Tap to choose colour and size</div></div><b>${money(p.sell)}</b></div>`:`<div class="card row" style="cursor:pointer;padding:10px 14px" onclick="${bmode==='ret'?'addRet':'addCart'}('${p.id}')"><div><b>${esc(p.name)}</b>${artLine(p)}<div class="mute">Stock ${p.stock}</div></div><b>${money(p.sell)}</b></div>`).join(''):(q.trim()?'<div class="empty">No matching product.</div>':'')}
 function artLine(p){return p&&p.barcode?`<div><b>Article / Barcode: ${esc(p.barcode)}</b></div>`:'<div class="mute">No article / barcode</div>'}
 function billList(){$('bl').innerHTML=billListHtml(bFilter())}
 function setBm(m){bmode=m;q='';const y=$('main').scrollTop;render();$('main').scrollTop=y}
@@ -318,18 +307,27 @@ function custHist(){const l=custSales(cph);if(!l.length)return;
  $('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>${esc(l[0].cust||'Customer')} · ${esc(cph)}</b><button class="btn sm sec" onclick="closeM()">Close</button></div>
  <div class="grid" style="margin:12px 0"><div class="card"><div class="mute">Total spent</div><b>${money(sum(l))}</b></div><div class="card"><div class="mute">Bills</div><b>${l.length}</b></div></div>
  ${l.map(x=>`<div class="card"><div class="row"><div><b>${pad(x.no)}</b><div class="mute">${new Date(x.ts).toLocaleString()}</div></div><b>${money(x.total)}</b></div><div class="mute" style="margin-top:6px">${x.items.map(i=>esc(i.name)+' x'+i.qty).join(', ')}</div></div>`).join('')}</div></div>`}
+const idisc=i=>{const v=Math.max(0,+i.dv||0);return i.dm==='pct'?Math.round(i.price*Math.min(v,100)/100):Math.min(v,i.price)};
+const lineNet=i=>(i.price-idisc(i))*i.qty;
+const cartSub=()=>cart.reduce((s,i)=>s+lineNet(i),0);
+const lineText=i=>money(i.price)+(idisc(i)?' − '+money(idisc(i))+' = '+money(i.price-idisc(i)):'');
+function setIdm(x,m){if(cart[x].dm!==m){cart[x].dm=m;cart[x].dv=0}const y=$('main').scrollTop;render();$('main').scrollTop=y}
+function setIdv(x,v){const i=cart[x];i.dv=+v||0;$('ln'+x).textContent=lineText(i);$('st').textContent=money(cartSub());billTotal()}
 const discAmt=sub=>{const d=Math.max(0,+disc||0);return dmode==='pct'?Math.round(sub*Math.min(d,100)/100):Math.min(d,sub)};
 const dvText=sub=>dmode==='pct'&&disc>0?'= '+money(discAmt(sub))+' off':'';
 function setDm(m){if(dmode!==m){dmode=m;disc=0}const y=$('main').scrollTop;render();$('main').scrollTop=y}
-function billTotal(){const sub=cart.reduce((s,i)=>s+i.price*i.qty,0),tt=sub-discAmt(sub)-rcart.reduce((s,i)=>s+rLine(i),0);$('bt').textContent=money(Math.abs(tt));$('btl').textContent=tt<0?'Refund to customer':'Total';const kb=$('kbal');if(kb)kb.textContent=money(Math.max(0,tt-Math.min(Math.max(kpaid,0),Math.max(tt,0))));const e=$('dv');if(e)e.textContent=dvText(sub)}
+function billTotal(){const sub=cartSub(),tt=sub-discAmt(sub)-rcart.reduce((s,i)=>s+rLine(i),0);$('bt').textContent=money(Math.abs(tt));$('btl').textContent=tt<0?'Refund to customer':'Total';const kb=$('kbal');if(kb)kb.textContent=money(Math.max(0,tt-Math.min(Math.max(kpaid,0),Math.max(tt,0))));const e=$('dv');if(e)e.textContent=dvText(sub)}
+function billScan(){camScan(v=>scanCode(v))}
+function pickAdd(id){closeM();(bmode==='ret'?addRet:addCart)(id)}
 function scanCode(v,f){v=(v||'').trim();if(!v)return;
  if(bmode==='ret'){let p=S.products.find(x=>x.barcode&&x.barcode===v);
   if(!p){const l=S.products.filter(x=>x.name.toLowerCase().includes(v.toLowerCase()));if(l.length===1)p=l[0]}
-  if(p){addRet(p.id);render();if(f&&$('sq'))$('sq').focus();return}toast('Barcode not found in inventory');return}
- const p=S.products.find(x=>x.barcode&&x.barcode===v);
+  if(p){pick(p.id);if(f&&$('sq'))$('sq').focus();return}toast('Barcode not found in inventory');return}
+ const m=S.products.filter(x=>x.barcode&&x.barcode===v),p=m[0];
+ if(p&&p.group&&gOf(p.id).length>1){q='';render();pick(p.id);return}
  if(p){if(p.stock<1){toast('Out of stock');return}addCart(p.id);q='';render();if(f&&$('sq'))$('sq').focus();return}
  const l=S.products.filter(x=>x.stock>0&&x.name.toLowerCase().includes(v.toLowerCase()));
- if(l.length===1){addCart(l[0].id);q='';render();return}
+ if(l.length&&firstOfGroup(l).length===1){q='';render();pick(l[0].id);return}
  toast('Barcode not found. Add it in Inventory')}
 // Barcode scanner machine (USB / Bluetooth keyboard type): works even when no box is selected
 let kbuf='',klast=0;
@@ -426,10 +424,11 @@ function printer(){const on=pr.dev&&pr.dev.gatt&&pr.dev.gatt.connected;
  <div class="card" style="background:var(--brand);color:#fff"><b>Auto-reconnect</b><div style="font-size:13px;margin-top:4px">A connected printer is remembered on this device and reconnects when you open the app (Chrome on Android). On iPhone use Print (any printer).</div></div>`}
 function addCart(id){const p=S.products.find(x=>x.id===id),c=cart.find(x=>x.id===id);
  if(c){if(c.qty<p.stock)c.qty++;else toast('No more stock')}else cart.push({id,name:p.name,price:p.sell,cost:p.cost,qty:1});
- const y=$('main').scrollTop;render();$('main').scrollTop=y}
+ const typed=q;q='';
+ const y=$('main').scrollTop;render();$('main').scrollTop=y;if(typed&&$('sq'))$('sq').focus({preventScroll:true})}
 function qty(x,d){const i=cart[x],p=S.products.find(p=>p.id===i.id);i.qty+=d;if(i.qty>p.stock){i.qty=p.stock;toast('No more stock')}if(i.qty<1)cart.splice(x,1);render()}
 function checkout(){
- const sub=cart.reduce((s,i)=>s+i.price*i.qty,0),dd=discAmt(sub),rv=rcart.reduce((s,i)=>s+rLine(i),0),sale={no:S.shop.next,ts:Date.now(),items:cart.map(i=>({...i})),disc:dd,total:sub-dd-rv,pay,cust:cust.trim(),phone:cph.trim(),prints:0};
+ const sub=cartSub(),dd=discAmt(sub),rv=rcart.reduce((s,i)=>s+rLine(i),0),sale={no:S.shop.next,ts:Date.now(),items:cart.map(i=>({...i,disc:idisc(i)})),disc:dd,total:sub-dd-rv,pay,cust:cust.trim(),phone:cph.trim(),prints:0};
  let kpd=0;
  if(pay==='Udhaar (Khata)'){const T=sale.total;if(!cust.trim()&&!cph.trim()){toast('Enter customer name or phone for udhaar');return}if(T<=0){toast('Udhaar needs a bill amount');return}kpd=Math.min(Math.max(kpaid,0),T);if(T-kpd<=0){toast('Full amount is paid. Choose Cash instead of Udhaar');return}}
  if(dmode==='pct'&&dd>0)sale.dpct=Math.min(+disc,100);
@@ -446,10 +445,10 @@ const fmtD2=t=>{const d=new Date(t),h=d.getHours(),m=['Jan','Feb','Mar','Apr','M
 const fmtD3=t=>{const d=new Date(t),h=d.getHours();return (d.getMonth()+1)+'/'+d.getDate()+'/'+d.getFullYear()+', '+(h%12||12)+':'+String(d.getMinutes()).padStart(2,'0')+' '+(h<12?'AM':'PM')};
 const DEF_NOTES='NO EXCHANGE AFTER 7 Days.\nWithout bill no exchange acceptible.\nused items are not acceptible to exchange.\npurchased items will not be returned only exchange.\nbridal Item are not acceptable to exchange and return.';
 const notesOf=()=>(S.shop.notes===undefined?DEF_NOTES:S.shop.notes).split('\n').map(x=>x.trim()).filter(Boolean);
-function rcLines(s){const sub=s.items.reduce((a,i)=>a+i.price*i.qty,0),d=Math.min(s.disc||0,sub);let acc=0;
- const L=s.items.map((i,x)=>{const lt=i.price*i.qty;const am=d===0?lt:(x===s.items.length-1?sub-d-acc:Math.round(lt*(sub-d)/sub));acc+=am;return{id:i.id,name:i.name,qty:i.qty,retail:i.price,rate:am/i.qty,amount:am}});
+function rcLines(s){const sub=s.items.reduce((a,i)=>a+i.price*i.qty,0),net=s.items.reduce((a,i)=>a+(i.price-(i.disc||0))*i.qty,0),bd=Math.min(s.disc||0,net),d=sub-net+bd;let acc=0;
+ const L=s.items.map((i,x)=>{const lt=(i.price-(i.disc||0))*i.qty;const am=bd===0?lt:(x===s.items.length-1?net-bd-acc:Math.round(lt*(net-bd)/net));acc+=am;return{id:i.id,name:i.name,qty:i.qty,retail:i.price,rate:am/i.qty,amount:am}});
  const RL=(s.rets||[]).map(i=>({id:i.id,name:i.name,qty:i.qty,retail:i.price,rate:i.price-(i.disc||0),amount:-(i.price-(i.disc||0))*i.qty})),rv=-RL.reduce((a,i)=>a+i.amount,0);
- return{L,RL,sub,d,rv,n:s.items.reduce((a,i)=>a+i.qty,0),tot:sub-d-rv}}
+ return{L,RL,sub,d,bd,rv,n:s.items.reduce((a,i)=>a+i.qty,0),tot:sub-d-rv}}
 function receiptText(s,nn){const sh=S.shop,w=sh.paper===58?32:48,nb=!!nn,bx=false,iw=w,L='-'.repeat(w),ed=bx?'+'+'-'.repeat(w-2)+'+':L,
  c=t=>' '.repeat(Math.max(0,(w-t.length)>>1))+t,rw=(a,b,n)=>a+' '.repeat(Math.max(1,n-a.length-b.length))+b,pl=(t,n)=>String(t).padStart(n),
  fr=t=>bx?'| '+t+' '.repeat(Math.max(0,iw-t.length))+' |':t,
@@ -465,7 +464,7 @@ function receiptText(s,nn){const sh=S.shop,w=sh.paper===58?32:48,nb=!!nn,bx=fals
  if(nar)o.push('Product Name',cl(H),L);else o.push('Product Name'.padEnd(nw)+cl(H),L);
  R.L.forEach(row);
  if(R.RL.length){o.push(L,'Returned items');R.RL.forEach(row)}
- o.push(L,rw('Total Qty:',String(R.n),w),L,rw('Items Amount',num(R.sub),w),rw('Items Discount'+(s.dpct?' ('+num(s.dpct)+'%)':''),num(R.d),w),...(R.rv?[rw('Returned Items','-'+num(R.rv),w)]:[]),L,
+ o.push(L,rw('Total Qty:',String(R.n),w),L,rw('Items Amount',num(R.sub),w),rw('Items Discount',num(R.d-R.bd),w),...(R.bd?[rw('Bill Discount'+(s.dpct?' ('+num(s.dpct)+'%)':''),num(R.bd),w)]:[]),...(R.rv?[rw('Returned Items','-'+num(R.rv),w)]:[]),L,
   rw(R.tot<0?'Refund to Customer':'Total Bill',num(Math.abs(R.tot)),w),...(s.due>0?[rw('Paid Now',num(s.paid),w),rw('Balance Due',num(s.due),w),...(s.kno?[rw('Khata #',kNo({no:s.kno}),w)]:[])]:[]),L);
  const nt=notesOf();if(nt.length)o.push('Note',...nt.flatMap((x,i)=>wrapT(x,w-3).map((y,j)=>(j?'   ':(i+1)+'. ')+y)),L);
  if(sh.footer)o.push(...wrapT('Message: '+sh.footer,w));
@@ -479,7 +478,7 @@ function receiptHtml(s,mode){mode=mode||'scr';const sh=S.shop,R=rcLines(s),a4=mo
  row=i=>nar?`<tr><td colspan="4" class="l pn">${esc(i.name)}</td></tr><tr>${vals(i)}</tr>`:`<tr><td class="l pn">${esc(i.name)}</td>${vals(i)}</tr>`,
  rows=R.L.map(row).join('')+(R.RL.length?`<tr><td colspan="${nar?4:5}" class="l sub">Returned items</td></tr>`+R.RL.map(row).join(''):''),
  foot=nar?`<tr><td colspan="4" class="l">Total Qty: ${R.n}</td></tr>`:`<tr><td class="l">Total</td><td>${R.n}</td><td></td><td></td><td></td></tr>`,
- tot=`<div class="bx tt"><div class="kv"><span>Items Amount</span><span>${num(R.sub)}</span></div><div class="kv"><span>Items Discount${s.dpct?' ('+num(s.dpct)+'%)':''}</span><span>${num(R.d)}</span></div>${R.rv?`<div class="kv"><span>Returned Items</span><span>-${num(R.rv)}</span></div>`:''}<div class="kv big"><span>${R.tot<0?'Refund to Customer':'Total Bill'}</span><span>${num(Math.abs(R.tot))}</span></div>${s.due>0?`<div class="kv"><span>Paid Now</span><span>${num(s.paid)}</span></div><div class="kv big"><span>Balance Due</span><span>${num(s.due)}</span></div>${s.kno?`<div class="kv"><span>Khata #</span><span>${kNo({no:s.kno})}</span></div>`:''}`:''}</div>`,
+ tot=`<div class="bx tt"><div class="kv"><span>Items Amount</span><span>${num(R.sub)}</span></div><div class="kv"><span>Items Discount</span><span>${num(R.d-R.bd)}</span></div>${R.bd?`<div class="kv"><span>Bill Discount${s.dpct?' ('+num(s.dpct)+'%)':''}</span><span>${num(R.bd)}</span></div>`:''}${R.rv?`<div class="kv"><span>Returned Items</span><span>-${num(R.rv)}</span></div>`:''}<div class="kv big"><span>${R.tot<0?'Refund to Customer':'Total Bill'}</span><span>${num(Math.abs(R.tot))}</span></div>${s.due>0?`<div class="kv"><span>Paid Now</span><span>${num(s.paid)}</span></div><div class="kv big"><span>Balance Due</span><span>${num(s.due)}</span></div>${s.kno?`<div class="kv"><span>Khata #</span><span>${kNo({no:s.kno})}</span></div>`:''}`:''}</div>`,
  nt=notesOf(),notes=nt.length?`<div class="sec"><b class="bar">Note</b><ol>${nt.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>`:'',
  msg=sh.footer?`<div class="sec"><b class="bar">Message</b><div class="ms">${esc(sh.footer)}</div></div>`:'';
  return `<div class="rc ${mode}${nar?' n58':''}"${mode==='scr'?` style="max-width:${nar?280:400}px"`:''}><div class="hd">${sh.logo?`<img src="${sh.logo}" alt="">`:''}<div class="nm">${esc(sh.name)}</div></div><div class="two">${info}</div><div class="tw"><table><thead>${head}</thead><tbody>${rows}</tbody><tfoot>${foot}</tfoot></table></div>${tot}${notes}${msg}<div class="sw">Software by Sami &amp; Sons</div></div>`}
@@ -489,16 +488,174 @@ function printDoc(no,mode){const s=S.sales.find(x=>x.no===no);if(!s)return;markP
  const a=$('printarea');a.style.width=mode==='a4'?'auto':(S.shop.paper===58?'58mm':'80mm');a.innerHTML=receiptHtml(s,mode);
  Promise.all([...a.querySelectorAll('img')].map(i=>i.decode?i.decode().catch(()=>0):0)).then(()=>setTimeout(()=>window.print(),50))}
 const printWin=no=>printDoc(no,'th'),printA4=no=>printDoc(no,'a4');
+let waFile=null,waNo=0;
+async function waImage(no){waFile=null;waNo=no;const s=S.sales.find(x=>x.no===no),sh=S.shop,R=rcLines(s),W=640,P=28;
+ let logo=null;if(sh.logo)logo=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=sh.logo});
+ const c=document.createElement('canvas');c.width=W;c.height=6000;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,c.height);let y=P;
+ const font=(z,b)=>g.font=(b?'800 ':'400 ')+z+'px Manrope,Arial,sans-serif';
+ const text=(t,x,al,z,b)=>{font(z,b);g.textAlign=al;g.fillStyle='#000';g.fillText(String(t),x,y)};
+ const wrap=(t,z,b,al,x)=>{font(z,b);let l='';const out=[];for(const w of String(t).split(' ')){const n=l?l+' '+w:w;if(l&&g.measureText(n).width>W-2*P){out.push(l);l=w}else l=n}out.push(l);out.forEach(v=>{y+=z*1.35;text(v,x??(al==='center'?W/2:P),al||'left',z,b)})};
+ const line=()=>{y+=12;g.strokeStyle='#999';g.setLineDash([3,4]);g.beginPath();g.moveTo(P,y);g.lineTo(W-P,y);g.stroke();g.setLineDash([])};
+ const kv=(a,b,z,bold)=>{y+=z*1.45;text(a,P,'left',z,bold);text(b,W-P,'right',z,true)};
+ if(logo){const h=Math.min(130,logo.height*180/logo.width),w=logo.width*h/logo.height;g.drawImage(logo,(W-w)/2,y,w,h);y+=h}
+ wrap(sh.name.toUpperCase(),34,true,'center');
+ [sh.addr,sh.phone1,sh.phone2].filter(Boolean).forEach(v=>wrap(v,21,false,'center'));
+ wrap(pad(s.no),23,true,'center');wrap(fmtD3(s.ts),20,false,'center');
+ if(s.cust)kv('Customer',s.cust,20);if(s.phone)kv('Contact',s.phone,20);line();
+ const cols=()=>[W*.14,W*.45,W*.69,W-P],row=(a,b)=>{y+=30;a.forEach((v,i)=>text(v,cols()[i],'right',21,b))};
+ row(['Qty','Retail','Rate','Amount'],true);line();
+ const item=i=>{wrap(i.name,21,true);row([i.qty,num(i.retail),num(i.rate),num(i.amount)]);line()};
+ R.L.forEach(item);if(R.RL.length){wrap('Returned items',21,true);R.RL.forEach(item)}
+ kv('Total Qty',R.n,20);kv('Items Amount',num(R.sub),22);kv('Items Discount',num(R.d-R.bd),22);if(R.bd)kv('Bill Discount',num(R.bd),22);if(R.rv)kv('Returned Items','-'+num(R.rv),22);
+ kv(R.tot<0?'Refund to Customer':'Total Bill',num(Math.abs(R.tot)),28,true);if(s.due>0){kv('Paid Now',num(s.paid),22);kv('Balance Due',num(s.due),26,true)}
+ const nt=notesOf();if(nt.length){wrap('Note',22,true);nt.forEach((n,i)=>wrap((i+1)+'. '+n,19))}
+ if(sh.footer){y+=8;wrap('Message',22,true);wrap(sh.footer,19)}
+ y+=14;wrap('Software by Sami & Sons',16,false,'center');
+ const out=document.createElement('canvas');out.width=W;out.height=y+P;out.getContext('2d').drawImage(c,0,0);
+ const blob=await new Promise(r=>out.toBlob(r,'image/png'));if(waNo===no&&blob)waFile=new File([blob],pad(no)+'.png',{type:'image/png'})}
+function sendWa(no){if(!waFile||waNo!==no){toast('Preparing receipt, tap again');waImage(no);return}markP(no);
+ if(navigator.canShare&&navigator.canShare({files:[waFile]}))navigator.share({files:[waFile]}).catch(()=>{});
+ else{const a=document.createElement('a');a.href=URL.createObjectURL(waFile);a.download=waFile.name;a.click();toast('Receipt image saved. Attach it in WhatsApp')}}
+function actBoxes(no){const b=(fn,color,label,path)=>`<button onclick="${fn}(${no})" style="border:0;border-radius:14px;background:${color};color:#fff;padding:10px 4px;font-weight:700;font-size:12px;line-height:1.2"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:0 auto 4px">${path}</svg>${label}</button>`;
+ return `<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px">
+ ${b('printSale','#2563eb','Bluetooth','<path d="M7 7l10 10-5 4V3l5 4L7 17"/>')}${b('printWin','#7c3aed','USB / Browser','<path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/>')}${b('printA4','#ea580c','A4 Print','<path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/>')}${b('sendWa','#16a34a','WhatsApp','<path d="M4 20l1.4-4A8 8 0 1 1 8 18.600zM9 9c0 3 3 6 6 6"/>')}</div>`}
+let ed=null;
+function editSale(no){const s=S.sales.find(x=>x.no===no);if(!s)return;ed=JSON.parse(JSON.stringify(s));edShow()}
+function edShow(){const u=ed.pay==='Udhaar (Khata)',y=$('modal').querySelector('.sheet')?.scrollTop||0;
+ $('modal').innerHTML=`<div class="modal"><div class="sheet"><div class="row"><b>Edit ${pad(ed.no)}</b><button class="btn sm sec" onclick="receipt(${ed.no})">Cancel</button></div>
+ ${ed.items.map((i,x)=>`<div class="card"><div class="row"><b>${esc(i.name)}</b><a href="#" onclick="ed.items.splice(${x},1);edShow();return false">Remove</a></div><label>Quantity</label><input type="number" min="1" value="${i.qty}" oninput="ed.items[${x}].qty=parseInt(this.value)||0;edTot()"><label>Price</label><input type="number" min="0" value="${i.price}" oninput="ed.items[${x}].price=+this.value||0;edTot()"><label>Discount per piece</label><input type="number" min="0" value="${i.disc||0}" oninput="ed.items[${x}].disc=+this.value||0;edTot()"></div>`).join('')}
+ <label>Add product (scan, or type any name / barcode)</label><div class="scanrow"><input id="eq" autocomplete="off" placeholder="Name or barcode" oninput="edFind(this.value)"><button class="btn sm" onclick="camScan(v=>{$('eq').value=v;edFind(v,true)})">Scan</button></div><div id="el"></div>
+ <label>Customer name</label><input value="${esc(ed.cust||'')}" oninput="ed.cust=this.value"><label>Customer phone</label><input value="${esc(ed.phone||'')}" oninput="ed.phone=this.value">
+ <label>Discount on total bill</label><input type="number" min="0" value="${ed.disc||0}" oninput="ed.disc=+this.value||0;delete ed.dpct;edTot()">
+ ${u?`<label>Paid at time of bill</label><input type="number" min="0" value="${ed.paid||0}" oninput="ed.paid=+this.value||0">`:`<label>Payment</label><select onchange="ed.pay=this.value">${[...new Set(['Cash','Card','Bank transfer','Easypaisa / JazzCash',ed.pay])].map(v=>`<option ${v===ed.pay?'selected':''}>${v}</option>`).join('')}</select>`}
+ <div class="row" style="margin:8px 0"><span>New total</span><b id="edt"></b></div><button class="btn" onclick="edSave()">Save changes</button></div></div>`;edTot();$('modal').querySelector('.sheet').scrollTop=y}
+const edSum=()=>ed.items.reduce((n,i)=>n+(i.price-Math.min(i.disc||0,i.price))*i.qty,0)-(ed.disc||0)-(ed.rets||[]).reduce((n,i)=>n+rLine(i),0);
+function edTot(){$('edt').textContent=money(edSum())}
+function edAdd(id){const p=S.products.find(x=>x.id===id);if(!p)return;const i=ed.items.find(x=>x.id===id);if(i)i.qty++;else ed.items.push({id,name:p.name,price:p.sell,cost:p.cost,qty:1,disc:0});edShow()}
+function edFind(v,scan){v=v.trim().toLowerCase();const box=$('el');if(!v){box.innerHTML='';return}
+ const code=S.products.filter(p=>p.barcode&&p.barcode.toLowerCase()===v);
+ if(scan&&code.length===1&&code[0].stock>0){edAdd(code[0].id);toast('Added: '+code[0].name);return}
+ const l=(code.length?code:S.products.filter(p=>(p.name+' '+(p.barcode||'')).toLowerCase().includes(v))).filter(p=>p.stock>0).slice(0,30);
+ box.innerHTML=l.map(p=>`<div class="card row" style="cursor:pointer;padding:10px 14px" onclick="edAdd('${p.id}')"><div><b>${esc(p.name)}</b><div class="mute">Stock ${p.stock}</div></div><b>${money(p.sell)}</b></div>`).join('')+`<div class="card"><b>Not in inventory? Add your own item</b><label>Item name</label><input id="xn" value="${esc(code.length?'':$('eq').value)}"><label>Sale price</label><input id="xp" type="number" min="0"><label>Purchase price (optional)</label><input id="xc" type="number" min="0"><button class="btn sec" onclick="edOwn()">Add this item</button></div>`}
+function edOwn(){const n=$('xn').value.trim(),pr=+$('xp').value||0;if(!n||pr<=0){toast('Enter item name and price');return}
+ ed.items.push({id:'own'+Date.now(),own:true,name:n,price:pr,cost:$('xc').value===''?pr:+$('xc').value||0,qty:1,disc:0});edShow()}
+function edSave(){const s=S.sales.find(x=>x.no===ed.no);if(!s)return;if(!ed.items.length){toast('A bill needs at least one product. Use Cancel bill instead');return}
+ if(ed.items.some(i=>i.qty<1)){toast('Quantity must be at least 1');return}
+ const d={};s.items.filter(i=>!i.own).forEach(i=>d[i.id]=(d[i.id]||0)-i.qty);ed.items.filter(i=>!i.own).forEach(i=>d[i.id]=(d[i.id]||0)+i.qty);
+ for(const id in d){const p=S.products.find(x=>x.id===id);if(d[id]>0&&(!p||p.stock<d[id])){toast('Not enough stock'+(p?' for '+p.name:''));return}}
+ ed.items.forEach(i=>i.disc=Math.min(i.disc||0,i.price));const total=edSum(),u=ed.pay==='Udhaar (Khata)';
+ if((ed.disc||0)>ed.items.reduce((n,i)=>n+(i.price-i.disc)*i.qty,0)){toast('Discount is more than the bill');return}
+ if(u&&(total<=0||ed.paid>total)){toast('Paid amount is more than the new total');return}
+ for(const id in d){const p=S.products.find(x=>x.id===id);if(p)p.stock-=d[id]}
+ ed.total=total;if(u){ed.due=total-(ed.paid||0);ks().forEach(k=>k.tx.forEach(t=>{if(t.type==='bill'&&t.bill===ed.no)Object.assign(t,{total,paid:ed.paid||0,due:ed.due,items:ed.items.map(i=>i.name+' x'+i.qty).join(', ')})}))}
+ Object.assign(s,ed);if(!('dpct' in ed))delete s.dpct;save();render();receipt(s.no);toast('Bill updated')}
 function receipt(no){const s=S.sales.find(x=>x.no===no);
  $('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>${pad(s.no)}</b><button class="btn sm sec" onclick="closeM()">Close</button></div>
  ${receiptHtml(s,'scr')}
- <button class="btn" style="margin-bottom:10px" onclick="printSale(${no})">Print on Bluetooth thermal printer</button><button class="btn sec" style="margin-bottom:10px" onclick="printWin(${no})">Print on thermal printer (USB / browser)</button><button class="btn sec" style="margin-bottom:10px" onclick="printA4(${no})">Print on A4 printer</button><div class="grid"><button class="btn sec" onclick="copyR(${no})">Copy receipt</button><a class="btn sec" style="text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(receiptText(s))}" onclick="markP(${no})">Send on WhatsApp</a></div><br><button class="btn del" onclick="cancelSale(${no})">Cancel bill (remove from record)</button></div></div>`}
+ ${actBoxes(no)}<button class="btn sec" style="margin-bottom:10px" onclick="editSale(${no})">Edit bill</button><button class="btn del" onclick="cancelSale(${no})">Cancel bill (products return to inventory)</button></div></div>`;waImage(no)}
 let confirmCancel=0;
+function archAdd(ts,ac,type,amt){const F=S.fin;if(!F||ts<F.start||!amt)return;const a=F.arch||(F.arch={}),k=dkey2(ts)+'|'+ac+'|'+type;a[k]=(a[k]||0)+amt}
+function archSale(x){const F=S.fin;if(!F||x.ts<F.start)return;const d=F.ds||(F.ds={}),k=dkey2(x.ts);d[k]=(d[k]||0)+x.total;const a=x.pay==='Udhaar (Khata)'?x.paid||0:x.total;archAdd(x.ts,acOf(x.pay),a<0?'Refund':'Sale received',a)}
+let pruned='';
+function prune(){const t=dkey2(Date.now());if(pruned===t)return;pruned=t;const d=new Date(),day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()-3);d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));d.setHours(0,0,0,0);
+ if(!S.sales.some(x=>x.ts>Date.now()-120*86400000))return;
+ const old=S.sales.filter(x=>x.ts<d.getTime());if(!old.length)return;old.forEach(archSale);S.sales=S.sales.filter(x=>x.ts>=d.getTime());save()}
+function deleteSale(no){const x=S.sales.find(y=>y.no===no);if(!x||!confirm('Delete this bill? Stock will NOT return to inventory.'))return;archSale(x);S.sales=S.sales.filter(y=>y!==x);save();closeM();toast('Bill deleted')}
 function cancelSale(no){const s=S.sales.find(x=>x.no===no);if(!s)return;if(!confirmCancel){confirmCancel=1;toast('Tap Cancel bill again to confirm');setTimeout(()=>confirmCancel=0,3000);return}confirmCancel=0;
  s.items.forEach(i=>{const p=S.products.find(p=>p.id===i.id);if(p)p.stock+=i.qty});(s.rets||[]).forEach(i=>{const p=S.products.find(p=>p.id===i.id);if(p)p.stock=Math.max(0,p.stock-i.qty)});
  S.sales=S.sales.filter(x=>x!==s);ks().forEach(k=>{k.tx=k.tx.filter(x=>!(x.type==='bill'&&x.bill===no))});if(s.no===S.shop.next-1)S.shop.next--;save();closeM();toast('Bill cancelled and removed')}
 
 // ======== KHATA (UDHAAR) ========
+const LT={amanat:{t:'Amanat (held with us)',in:'Money received to keep',out:'Money returned'},diya:{t:'Our money with others',in:'Money we gave',out:'Money received back'}};
+let lf='all',lopen=null;
+const ls=()=>S.ledger||(S.ledger=[]);
+const lMine=()=>ls().filter(a=>LT[a.type]);
+const lBal=a=>a.tx.reduce((s,t)=>s+(t.k==='in'?t.amt:-t.amt),0);
+const lSigned=a=>(a.type==='diya'?-1:1)*lBal(a);
+const lSide=a=>{const v=lSigned(a);return v>0.001?'We have to pay':v<-0.001?'We have to receive':'Clear'};
+const lOwe=()=>lMine().reduce((s,a)=>s+Math.max(0,lSigned(a)),0);
+const lGet=()=>lMine().reduce((s,a)=>s+Math.max(0,-lSigned(a)),0);
+function ledger(){const a=lopen&&ls().find(x=>x.id===lopen);if(a)return lDetail(a);lopen=null;
+ const l=lMine().filter(x=>lf==='all'||x.type===lf);
+ return `<div class="top"><h1>Amanat &amp; Personal</h1><button class="btn sm" onclick="lForm()">+ Add</button></div>
+ <div class="grid"><div class="card"><div class="mute">We have to pay</div><b style="color:var(--bad)">${money(lOwe())}</b></div><div class="card"><div class="mute">We have to receive</div><b>${money(lGet())}</b></div></div>
+ <div class="chips" style="flex-wrap:wrap">${[['all','All'],...Object.entries(LT).map(([k,v])=>[k,v.t])].map(([k,t])=>`<div class="chip ${lf===k?'on':''}" onclick="lf='${k}';render()">${t}</div>`).join('')}</div>
+ ${l.length?l.map(x=>`<div class="card row" style="cursor:pointer" onclick="lopen='${x.id}';render()"><div><b>${esc(x.name)}</b><div class="mute">${LT[x.type].t}${x.company?' · '+esc(x.company):''}</div><div class="mute">${esc(x.phone||'')}</div></div><div style="text-align:right"><b>${money(Math.abs(lBal(x)))}</b><div class="mute">${lSide(x)}</div></div></div>`).join(''):'<div class="empty">No entries yet. Tap + Add.</div>'}`}
+function lDetail(a){const L=LT[a.type];return `<div class="top"><h1>${esc(a.name)}</h1><button class="btn sm sec" onclick="lopen=null;render()">Back</button></div>
+ <div class="card"><div class="mute">${L.t}</div>${[a.company,a.phone,a.addr,a.note].filter(Boolean).map(v=>`<div>${esc(v)}</div>`).join('')}<div class="mute" style="margin-top:8px">${lSide(a)}</div><div class="big">${money(Math.abs(lBal(a)))}</div><button class="btn sm sec" onclick="lForm('${a.id}')">Edit details</button></div>
+ <div class="card"><label>Amount</label><input id="la" type="number" min="0"><label>Note</label><input id="ln_note"><button class="btn" style="margin-bottom:8px" onclick="lTx('${a.id}','in')">${L.in}</button><button class="btn sec" onclick="lTx('${a.id}','out')">${L.out}</button></div>
+ <h2>History</h2>${a.tx.length?a.tx.slice().reverse().map(t=>`<div class="card row"><div><b>${L[t.k]}</b><div class="mute">${new Date(t.ts).toLocaleString()}${t.note?' · '+esc(t.note):''}</div></div><div style="text-align:right"><b>${money(t.amt)}</b><br><a href="#" onclick="lDelTx('${a.id}','${t.id}');return false">Remove</a></div></div>`).join(''):'<div class="empty">No entries yet.</div>'}
+ <button class="btn del" onclick="lDel('${a.id}')">Delete this account</button>`}
+function lForm(id){const a=ls().find(x=>x.id===id)||{type:LT[lf]?lf:'amanat'};
+ $('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>${id?'Edit details':'New account'}</b><button class="btn sm sec" onclick="closeM()">Close</button></div>
+ <label>Type</label><select id="lt" ${id?'disabled':''}>${Object.entries(LT).map(([k,v])=>`<option value="${k}" ${k===a.type?'selected':''}>${v.t}</option>`).join('')}</select>${[['nm','Name','name'],['ph','Phone','phone'],['ad','Address','addr'],['nt','Note','note']].map(([i,l,f])=>`<label>${l}</label><input id="l_${i}" value="${esc(a[f]||'')}">`).join('')}
+ ${id?'':'<label>Old balance (optional)</label><input id="l_op" type="number" min="0">'}<button class="btn" onclick="lSave('${id||''}')">Save</button></div></div>`}
+function lSave(id){const v=i=>$('l_'+i).value.trim(),n=v('nm');if(!n){toast('Enter a name');return}
+ const d={name:n,phone:v('ph'),addr:v('ad'),note:v('nt')};
+ if(id)Object.assign(ls().find(x=>x.id===id),d);else{const op=+$('l_op').value||0,a={id:'l'+Date.now(),type:$('lt').value,...d,tx:op>0?[{id:'t'+Date.now(),ts:Date.now(),k:'in',amt:op,note:'Old balance'}]:[]};ls().unshift(a);lopen=a.id}
+ save();closeM();toast('Saved')}
+function lTx(id,k){const amt=+$('la').value;if(!(amt>0)){toast('Enter amount');return}ls().find(x=>x.id===id).tx.push({id:'t'+Date.now(),ts:Date.now(),k,amt,note:$('ln_note').value.trim()});save();render();toast('Entry saved')}
+function lDelTx(id,t){if(!confirm('Remove this entry?'))return;const a=ls().find(x=>x.id===id);a.tx=a.tx.filter(x=>x.id!==t);save();render()}
+function lDel(id){if(!confirm('Delete this account and its history?'))return;S.ledger=ls().filter(x=>x.id!==id);lopen=null;save();render()}
+const AC={cash:'Cash',bank:'Bank',wallet:'JazzCash / Easypaisa'};
+const FK={oin:'Other income',dep:'Owner cash deposit',rent:'Shop rent',elec:'Electricity bill',sal:'Staff salary',tran:'Transport',exp:'Other expense',draw:'Owner withdrawal',buy:'Stock purchase',supp:'Supplier payment'};
+let fr='today',ff='',ft='';
+const acOf=p=>/JazzCash/.test(p||'')?'wallet':/Card|Bank/.test(p||'')?'bank':'cash';
+const dkey2=t=>{const d=new Date(t),p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())};
+function fMoves(){const F=S.fin,m=[],add=(ts,ac,amt,type,note,id)=>{if(ts>=F.start&&amt)m.push({ts,ac,amt,type,note,id})};
+ S.sales.forEach(s=>{const u=s.pay==='Udhaar (Khata)',a=u?s.paid||0:s.total;add(s.ts,acOf(s.pay),a,a<0?'Refund':'Sale received',pad(s.no))});
+ ks().forEach(k=>k.tx.forEach(t=>{if(t.type==='pay')add(t.ts,'cash',t.amt,'Customer recovery',k.name)}));
+ F.tx.forEach(t=>{if(!t.void)add(t.ts,t.ac,t.k==='oin'||t.k==='dep'?t.amt:-t.amt,FK[t.k],t.note,t.id)});
+  for(const [k,v] of Object.entries(F.arch||{})){const [d,ac,type]=k.split('|');add(new Date(d+'T12:00').getTime(),ac,v,type,'Old bills')}
+ return m.sort((a,b)=>a.ts-b.ts)}
+function fSpan(){const d=new Date();d.setHours(0,0,0,0);let a=new Date(d),b=new Date(d);
+ if(fr==='yest'){a.setDate(a.getDate()-1);b=new Date(a)}if(fr==='week')a.setDate(a.getDate()-(a.getDay()+6)%7);if(fr==='month')a.setDate(1);if(fr==='year')a.setMonth(0,1);
+ return fr==='custom'?[ff||dkey2(d),ft||ff||dkey2(d)]:[dkey2(a),dkey2(b)]}
+function fData(){const [a,b]=fSpan(),all=fMoves(),o=S.fin.open,open={...o};all.filter(x=>dkey2(x.ts)<a).forEach(x=>open[x.ac]+=x.amt);
+ const l=all.filter(x=>{const k=dkey2(x.ts);return k>=a&&k<=b}),close={...open};l.forEach(x=>close[x.ac]+=x.amt);
+ const tot=o=>o.cash+o.bank+o.wallet,now={...o};all.forEach(x=>now[x.ac]+=x.amt);
+ const sales=S.sales.filter(s=>{const k=dkey2(s.ts);return s.ts>=S.fin.start&&k>=a&&k<=b}).reduce((n,s)=>n+s.total,0)+Object.entries(S.fin.ds||{}).reduce((n,[k,v])=>n+(k>=a&&k<=b?v:0),0);
+ const days={};let run=tot(open);l.forEach(x=>{const k=dkey2(x.ts),d=days[k]||(days[k]={k,open:run,in:0,out:0});x.amt>0?d.in+=x.amt:d.out-=x.amt;run+=x.amt;d.close=run});
+ return{a,b,l,open,close,now,tot,sales,days:Object.values(days).reverse()}}
+const fRow=(l,v)=>`<div class="row" style="margin:4px 0"><span>${l}</span><b>${v}</b></div>`;
+function finance(){const F=S.fin,head=`<div class="top"><h1>Daily Hisab</h1><button class="btn sm sec" onclick="go('home')">Back</button></div>`;
+ if(S.shop.pin&&!pinOpen)return head+'<div class="card empty">Only the owner can see this.<br><br><button class="btn sm" onclick="profTap()">Enter PIN</button></div>';
+ if(!F)return head+`<div class="card"><p>Enter the money you had at the start of today.</p>${Object.entries(AC).map(([k,v])=>`<label>${v}</label><input id="o_${k}" type="number" placeholder="0">`).join('')}<button class="btn" onclick="fStart()">Start Daily Hisab</button></div>`;
+ const D=fData(),by={};D.l.forEach(x=>by[x.type]=(by[x.type]||0)+x.amt);
+ const due=F.tx.filter(t=>!t.void&&t.k==='buy'&&t.due>0);
+ return head+`<div class="card"><div class="mute">Available balance now</div><div class="big">${money(D.tot(D.now))}</div>${Object.entries(AC).map(([k,v])=>fRow(v,money(D.now[k]))).join('')}</div>
+ <div class="grid"><button class="btn" onclick="fForm('buy')">Buy stock</button><button class="btn sec" onclick="fForm('exp')">Money in / out</button></div>
+ <div class="chips" style="flex-wrap:wrap;margin-top:12px">${[['today','Today'],['yest','Yesterday'],['week','This week'],['month','This month'],['year','This year'],['custom','Custom']].map(([k,t])=>`<div class="chip ${fr===k?'on':''}" onclick="fr='${k}';render()">${t}</div>`).join('')}</div>
+ ${fr==='custom'?`<label>From</label><input type="date" value="${D.a}" onchange="ff=this.value;render()"><label>To</label><input type="date" value="${D.b}" onchange="ft=this.value;render()">`:''}
+ <div class="card">${fRow('Opening balance',money(D.tot(D.open)))}${fRow('Total sales (with udhaar)',money(D.sales))}${Object.entries(by).map(([k,v])=>fRow(k,(v>0?'+ ':'− ')+money(Math.abs(v)))).join('')}${fRow('Closing balance',money(D.tot(D.close)))}${Object.entries(AC).map(([k,v])=>`<div class="mute">${v}: ${money(D.open[k])} → ${money(D.close[k])}</div>`).join('')}</div>
+ ${due.length?'<h2>Supplier payments due</h2>'+due.map(t=>`<div class="card row"><div><b>${esc(t.sup||'Supplier')}</b><div class="mute">${esc(t.note)}</div></div><button class="btn sm" onclick="fForm('supp','${t.id}')">Pay ${money(t.due)}</button></div>`).join(''):''}
+ ${fr!=='today'&&fr!=='yest'&&D.days.length?'<h2>Day by day</h2>'+D.days.map(d=>`<div class="card" onclick="fr='custom';ff=ft='${d.k}';render()"><b>${d.k}</b>${fRow('Opening',money(d.open))}${fRow('In / Out','+ '+money(d.in)+' / − '+money(d.out))}${fRow('Closing',money(d.close))}</div>`).join(''):''}
+ ${(b=>b.length?'<h2>Stock purchases (not in inventory)</h2>'+b.slice().reverse().map(t=>`<div class="card row"><div><b>${esc(t.what||t.note)}</b><div class="mute">${fmtD(t.ts)}${t.sup?' · '+esc(t.sup):''}</div><div class="mute">Paid ${money(t.total-t.due)} · Due ${money(t.due)}</div></div><b>${money(t.total)}</b></div>`).join(''):'')(F.tx.filter(t=>t.k==='buy'&&!t.void))}
+ <h2>Transactions</h2>${D.l.slice().reverse().map(x=>`<div class="card row"><div><b>${x.type}</b><div class="mute">${fmtD(x.ts)} · ${AC[x.ac]} · ${esc(x.note||'')}</div></div><div style="text-align:right"><b>${money(x.amt)}</b>${x.id?`<br><a href="#" onclick="fVoid('${x.id}');return false">Cancel</a>`:''}</div></div>`).join('')||'<div class="empty">No money moved in these dates.</div>'}
+ <div class="grid"><button class="btn sec" onclick="fCsv()">Excel (CSV)</button><button class="btn sec" onclick="fPdf()">Print / PDF</button></div>`}
+function fStart(){const d=new Date();d.setHours(0,0,0,0);S.fin={start:d.getTime(),open:Object.fromEntries(Object.keys(AC).map(k=>[k,+$('o_'+k).value||0])),tx:[]};save();render()}
+function fForm(k,ref){const t=S.fin.tx.find(x=>x.id===ref),inp=(i,l,type,v)=>`<label>${l}</label><input id="${i}" type="${type}" value="${v??''}">`;
+ $('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>${k==='buy'?'Buy stock':k==='supp'?'Pay supplier':'Money in / out'}</b><button class="btn sm sec" onclick="closeM()">Close</button></div>
+ ${k==='exp'?`<label>Type</label><select id="fk">${Object.entries(FK).filter(([x])=>x!=='buy'&&x!=='supp').map(([x,v])=>`<option value="${x}">${v}</option>`).join('')}</select>`:''}
+ ${k==='buy'?`${inp('fw','What did you buy? (e.g. summer sandals)','text')}${inp('fs','Supplier name','text')}${inp('fto','Total purchase amount','number')}`:''}
+ ${inp('fa',k==='buy'?'Amount paid now (0 if on credit)':'Amount','number',t&&t.due)}<label>Account</label><select id="fac">${Object.entries(AC).map(([x,v])=>`<option value="${x}">${v}</option>`).join('')}</select>${inp('fn','Note','text')}
+ <button class="btn" onclick="fSave('${k}','${ref||''}')">Save</button></div></div>`}
+function fSave(k,ref){const amt=+$('fa').value||0,e={id:'f'+Date.now(),ts:Date.now(),k:k==='exp'?$('fk').value:k,ac:$('fac').value,amt,note:$('fn').value.trim()};
+ if(amt<0){toast('Amount cannot be negative');return}
+ if(k==='buy'){const w=$('fw').value.trim(),total=+$('fto').value||0;
+  if(!w||total<=0){toast('Add what you bought and the total');return}if(amt>total){toast('Paid is more than total');return}
+  Object.assign(e,{what:w,total,due:total-amt,sup:$('fs').value.trim(),note:w+(e.note?' · '+e.note:'')})}
+ else{if(amt<=0){toast('Enter amount');return}
+  if(k==='supp'){const b=S.fin.tx.find(x=>x.id===ref);if(amt>b.due){toast('More than the amount due');return}b.due-=amt;e.ref=ref;e.note=(b.sup||'Supplier')+(e.note?' · '+e.note:'')}}
+ S.fin.tx.push(e);save();closeM();toast('Saved')}
+function fVoid(id){const t=S.fin.tx.find(x=>x.id===id);
+ if(t.k==='buy'&&S.fin.tx.some(x=>!x.void&&x.ref===id)){toast('Cancel its supplier payments first');return}
+ if(!confirm('Cancel this entry? It stays saved as cancelled.'))return;t.void=Date.now();
+ if(t.k==='buy'&&t.pid){const p=S.products.find(x=>x.id===t.pid);if(p)p.stock-=t.qty}
+ if(t.k==='supp'){const b=S.fin.tx.find(x=>x.id===t.ref);if(b)b.due+=t.amt}save();render()}
+function fCsv(){const D=fData(),q=v=>'"'+String(v??'').replace(/^[=+@]/,"'$&").replace(/"/g,'""')+'"',r=[['Date','Type','Account','Amount','Note'],['','Opening balance','',D.tot(D.open),''],...D.l.map(x=>[fmtD(x.ts),x.type,AC[x.ac],x.amt,x.note]),['','Closing balance','',D.tot(D.close),'']];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+r.map(l=>l.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download='hisab-'+D.a+'-'+D.b+'.csv';a.click()}
+function fPdf(){const D=fData();$('printarea').style.width='auto';$('printarea').innerHTML=`<h2>${esc(S.shop.name)}: Daily Hisab ${D.a} to ${D.b}</h2><p>Opening ${money(D.tot(D.open))} · Closing ${money(D.tot(D.close))}</p><table style="width:100%">${D.l.map(x=>`<tr><td>${fmtD(x.ts)}</td><td>${x.type}</td><td>${AC[x.ac]}</td><td>${esc(x.note||'')}</td><td>${money(x.amt)}</td></tr>`).join('')}</table>`;window.print()}
 const ks=()=>S.khata||(S.khata=[]);
 const kNo=k=>'K-'+String(k.no).padStart(3,'0');
 const kBal=k=>k.tx.reduce((s,t)=>s+(t.type==='bill'?t.due:t.type==='add'?t.amt:-t.amt),0);
@@ -551,158 +708,14 @@ function kDel(id,tid){if(!confirm('Remove this entry?'))return;const k=ks().find
 function kRemove(id,bills){const k=ks().find(x=>x.id===id);if(!k)return;
  const mine=S.sales.filter(s=>s.kid===id),b=kBal(k);
  if(!confirm(`Permanently delete ${k.name} (${kNo(k)})?\nBalance: ${money(b)}\n`+(bills?`${mine.length} bill(s) will also be deleted and their stock returned.`:'Bills stay in Sales history.')+'\nThis cannot be undone.'))return;
- if(bills){mine.forEach(s=>{s.items.forEach(i=>{const p=S.products.find(p=>p.id===i.id);if(p)p.stock+=i.qty});(s.rets||[]).forEach(i=>{const p=S.products.find(p=>p.id===i.id);if(p)p.stock=Math.max(0,p.stock-i.qty)})});S.sales=S.sales.filter(s=>s.kid!==id)}
+ const kk=ks().find(x=>x.id===id);kk.tx.forEach(t=>{if(t.type==='pay')archAdd(t.ts,'cash','Customer recovery',t.amt)});
+ if(bills){mine.forEach(archSale);S.sales=S.sales.filter(s=>s.kid!==id)}
  else mine.forEach(s=>{delete s.kid;delete s.kno;s.kdel=1});
  S.khata=ks().filter(x=>x.id!==id);kopen=null;save();render();toast('Khata deleted')}
 function kNewForm(){$('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>New khata account</b><button class="btn sm sec" onclick="closeM()">Close</button></div>
  <label>Customer name</label><input id="knm"><label>Phone</label><input id="kph" type="tel"><label>Old udhaar balance (optional)</label><input id="kob" type="number" min="0"><label>Collect on (date)</label><input id="kod" type="date"><label>Notes</label><textarea id="knt" rows="3"></textarea><button class="btn" onclick="kCreate()">Create account</button></div></div>`}
 function kCreate(){const n=$('knm').value.trim(),ph=$('kph').value.trim();if(!n){toast('Enter customer name');return}if(ph&&kFind(ph,'')){toast('This phone already has an account');return}
  const k=kNew(n,ph);k.note=$('knt').value;k.due=$('kod').value;const ob=+$('kob').value||0;if(ob>0)k.tx.push({id:'t'+Date.now(),ts:Date.now(),type:'add',amt:ob,note:'Old balance'});save();kopen=k.id;closeM()}
-// ======== STICKER DESIGNER ========
-const LB=()=>Object.assign({lang:'tspl',tgap:2,dens:10,ox:0,oy:0,copies:1,paper:'roll'},S.shop.lbl2||{});
-const NEW=()=>({name:'',w:30,h:20,rot:0,cols:1,gap:2,shape:'rect',bg:0,dark:false,els:[]});
-let lbStep=1,D=NEW(),sel=[],undoS=[],redoS=[],zoom=1,multi=false,nudge=false,drag=null,csv=[];
-function genCode(){let n=S.shop.bcn||100000,c;do{n++;c='20'+String(n).padStart(8,'0')}while(S.products.some(p=>p.barcode===c));S.shop.bcn=n;return c}
-const C128=('212222 222122 222221 121223 121322 131222 122213 122312 132212 221213 221312 231212 112232 122132 122231 113222 123122 123221 223211 221132 221231 213212 223112 312131 311222 321122 321221 312212 322112 322211 212123 212321 232121 111323 131123 131321 112313 132113 132311 211313 231113 231311 112133 112331 132131 113123 113321 133121 313121 211331 231131 213113 213311 213131 311123 311321 331121 312113 312311 332111 314111 221411 431111 111224 111422 121124 121421 141122 141221 112214 112412 122114 122411 142112 142211 241211 221114 413111 241112 134111 111242 121142 121241 114212 124112 124211 411212 421112 421211 212141 214121 412121 111143 111341 131141 114113 114311 411113 411311 113141 114131 311141 411131 211412 211214 211232 2331112').split(' ');
-function code128(txt){txt=String(txt).replace(/[^\x20-\x7E]/g,'?');if(!txt)return null;const v=[];let mode;
- const dg=/^\d+$/.test(txt);
- if(dg&&txt.length>=4&&txt.length%2===0){mode='C';v.push(105);for(let i=0;i<txt.length;i+=2)v.push(+txt.slice(i,i+2))}
- else if(dg&&txt.length>=5){v.push(104,txt.charCodeAt(0)-32,99);for(let i=1;i<txt.length;i+=2)v.push(+txt.slice(i,i+2))}
- else{v.push(104);for(const c of txt)v.push(c.charCodeAt(0)-32)}
- let s=v[0];for(let i=1;i<v.length;i++)s+=v[i]*i;v.push(s%103,106);
- const bits=Array(10).fill(0);let bar=1;
- v.forEach(x=>{[...C128[x]].forEach(w=>{for(let k=0;k<+w;k++)bits.push(bar);bar^=1});bar=1});
- for(let i=0;i<10;i++)bits.push(0);
- return {getWidth:()=>bits.length,getHeight:()=>1,get:(x)=>!!bits[x]}}
-function lbMatrix(t,type){try{if(type!=='qr')return code128(t);return new ZXing.MultiFormatWriter().encode(String(t),ZXing.BarcodeFormat.QR_CODE,1,1,new Map())}catch(e){return null}}
-function elSvg(e,row){const{x,y,w,h}=e,c=e.red?'#d00':'#000',v=String(e.v||'').replace(/\{(\d+)\}/g,(m,n)=>row&&row[n-1]!==undefined?row[n-1]:m).replace('{date}',new Date().toLocaleDateString('en-GB')).replace('{time}',new Date().toTimeString().slice(0,5));
- const text=(s,cx,cy,fs,mw)=>`<text x="${cx}" y="${cy+fs*.35}" font-size="${fs}" fill="${c}" text-anchor="middle" ${e.bold?'font-weight="bold"':''} ${s.length*fs*.6>mw?`textLength="${mw}" lengthAdjust="spacingAndGlyphs"`:''}>${esc(s)}</text>`;
- if(e.t==='text'){const l=v.split('\n'),fs=h/l.length/1.2;return l.map((s,i)=>text(s,x+w/2,y+fs*1.2*(i+.5),fs,w)).join('')}
- if(e.t==='icon')return text(v,x+w/2,y+h/2,Math.min(w,h),w);
- if(e.t==='bar'||e.t==='qr'){const m=v&&lbMatrix(v,e.t);if(!m)return '';const mw=m.getWidth(),mh=m.getHeight(),qr=e.t==='qr',bh=qr?0:h*.72,u=qr?Math.min(w,h)/mw:w/mw;let d='';
-  for(let j=0;j<(qr?mh:1);j++)for(let i=0;i<mw;i++)if(m.get(i,j))d+=`M${x+i*u} ${y+j*u}h${u}v${qr?u:bh}h${-u}z`;
-  return `<path d="${d}" fill="${c}" shape-rendering="crispEdges"/>`+(qr?'':text(v,x+w/2,y+h*.87,h*.24,w))}
- if(e.t==='img')return `<image href="${e.v}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none"/>`;
- const a=`fill="none" stroke="${c}" stroke-width=".35"`;
- if(e.t==='line')return `<line x1="${x}" y1="${y+h/2}" x2="${x+w}" y2="${y+h/2}" ${a} ${e.v==='dash'?'stroke-dasharray="1.2 .8"':''}/>`;
- if(e.t==='shape')return e.v==='circle'?`<ellipse cx="${x+w/2}" cy="${y+h/2}" rx="${w/2}" ry="${h/2}" ${a}/>`:e.v==='tri'?`<path d="M${x+w/2} ${y}L${x+w} ${y+h}H${x}Z" ${a}/>`:`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${e.v==='round'?2:0}" ${a}/>`;
- if(e.t==='table'){const[r,k]=v.split('x').map(Number);let o=`<rect x="${x}" y="${y}" width="${w}" height="${h}" ${a}/>`;for(let i=1;i<r;i++)o+=`<path d="M${x} ${y+h*i/r}h${w}" ${a}/>`;for(let i=1;i<k;i++)o+=`<path d="M${x+w*i/k} ${y}v${h}" ${a}/>`;return o}
- return ''}
-function lbSvg(row,d,W,H,edit){const w=+d.w,h=+d.h,rx=d.shape==='round'?3:0,sh=a=>d.shape==='circle'?`<ellipse cx="${w/2}" cy="${h/2}" rx="${w/2}" ry="${h/2}" ${a}/>`:`<rect width="${w}" height="${h}" rx="${rx}" ${a}/>`;
- let bg=sh('fill="#fff"');
- if(d.bg===1)bg+=`<defs><pattern id="st" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".3" height="3" fill="#000"/></pattern></defs>`+sh('fill="url(#st)"');
- if(d.bg===2)bg+=`<path d="M${w/2} 0V${h}M0 ${h/2}H${w}" stroke="#000" stroke-width=".25" stroke-dasharray="1 .7"/>`+sh('fill="none" stroke="#000" stroke-width=".4"');
- let body=d.els.map(e=>elSvg(e,row)).join('');
- if(d.dark)body=`<defs><filter id="inv"><feColorMatrix values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/></filter></defs><g filter="url(#inv)">${sh('fill="#fff"')}${body}</g>`;
- let ui='';if(edit)d.els.forEach((e,i)=>{const s=sel.includes(i);ui+=`<rect data-i="${i}" x="${e.x}" y="${e.y}" width="${e.w}" height="${e.h}" fill="transparent" ${s?'stroke="var(--brand)" stroke-width=".3"':''}/>`;if(s&&!e.lock)ui+=`<circle data-i="${i}" data-r="1" cx="${e.x+e.w}" cy="${e.y+e.h}" r="${w/30}" fill="var(--brand)"/>`});
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${W}" height="${H}" font-family="Arial,sans-serif" overflow="${edit?'visible':'hidden'}">${bg}${body}${ui}</svg>`}
-function keep(){undoS.push(JSON.stringify(D.els));if(undoS.length>40)undoS.shift();redoS=[]}
-function hist(a,b){if(!a.length)return;b.push(JSON.stringify(D.els));D.els=JSON.parse(a.pop());sel=[];render()}
-function add(t,v,w,h,o){keep();w=Math.min(w,D.w);h=Math.min(h,D.h);D.els.push({t,v,x:(D.w-w)/2,y:(D.h-h)/2,w,h,...o});sel=[D.els.length-1];closeM()}
-function sheet(title,html){$('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>${title}</b><button class="btn sm sec" onclick="closeM()">Close</button></div>${html}</div></div>`}
-const chips=(a,f)=>`<div class="chips" style="flex-wrap:wrap">${a.map(([l,v])=>`<div class="chip" onclick="${f}('${v}')">${l}</div>`).join('')}</div>`;
-function addShape(v){add('shape',v,D.w*.6,D.h*.6)}
-function addIcon(v){add('icon',v,8,8)}
-function addLine(v){add('line',v,D.w*.8,2)}
-function addMat(v){add('text',v,D.w*.8,D.h*.25,{bold:1})}
-function addTime(v){add('text',v,D.w*.6,D.h*.2)}
-function addTable(v){add('table',v,D.w*.9,D.h*.8)}
-function addProd(id){const p=S.products.find(x=>x.id===id);if(!p)return;if(!p.barcode){p.barcode=genCode();save()}keep();const w=D.w*.9,x=D.w*.05;
- D.els.push({t:'text',v:p.name,x,y:D.h*.05,w,h:D.h*.2,bold:1},{t:'bar',v:p.barcode,x,y:D.h*.28,w,h:D.h*.45},{t:'text',v:S.shop.cur+' '+num(p.sell),x,y:D.h*.75,w,h:D.h*.22,bold:1});sel=[];closeM()}
-function prodList(q){$('pl').innerHTML=S.products.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())).slice(0,8).map(p=>`<div class="card row" onclick="addProd('${p.id}')"><b>${esc(p.name)}</b><span>＋</span></div>`).join('')}
-function tool(k){
- if(k==='text')add('text','Text',D.w*.7,D.h*.22);
- else if(k==='bar'||k==='qr'){const v=prompt('Code / link','123456');if(v)add(k,v,k==='qr'?D.h*.7:D.w*.85,k==='qr'?D.h*.7:D.h*.5)}
- else if(k==='shape')sheet('Graphics',chips([['▭ Box','rect'],['▢ Rounded','round'],['◯ Circle','circle'],['△ Triangle','tri']],'addShape'));
- else if(k==='pic')sheet('Picture','<input type="file" accept="image/*" onchange="pic(this.files[0])">');
- else if(k==='mat'){sheet('Material',chips(['SALE','NEW','50% OFF','Thank you','MADE IN PAKISTAN'].map(s=>[s,s]),'addMat')+'<label>Product from inventory</label><input placeholder="Search product" oninput="prodList(this.value)"><div id="pl"></div>');prodList('')}
- else if(k==='icon')sheet('Icons',chips([...'★♥☎✉✂☂♻⚠☺✔✈⚡'].map(s=>[s,s]),'addIcon'));
- else if(k==='sym')sheet('Symbols',chips([...'₨$€£%#@&©®™→'].map(s=>[s,s]),'addIcon'));
- else if(k==='line')sheet('Line',chips([['Solid','solid'],['Dashed','dash']],'addLine'));
- else if(k==='table')sheet('Table',chips([['2×2','2x2'],['3×2','3x2'],['3×3','3x3'],['4×2','4x2']],'addTable'));
- else if(k==='time')sheet('Timer',chips([['Date','{date}'],['Time','{time}'],['Date + time','{date} {time}']],'addTime'));
- else if(k==='xl')sheet('Excel (save as CSV)',`<p class="mute">First row is headings. Put {1}, {2}… in Text or Bar Code for columns 1, 2… One label prints per row.</p><input type="file" accept=".csv,text/csv" onchange="loadCsv(this.files[0])">${csv.length?`<p>${csv.length} rows loaded</p><button class="btn sec" onclick="csv=[];closeM()">Remove data</button>`:''}`)}
-function pic(f){if(!f)return;const im=new Image();im.onload=()=>{const k=Math.min(1,240/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);const s=Math.min(D.w*.8/im.width,D.h*.8/im.height);add('img',c.toDataURL('image/png'),im.width*s,im.height*s);URL.revokeObjectURL(im.src)};im.src=URL.createObjectURL(f)}
-async function loadCsv(f){if(!f)return;csv=(await f.text()).split(/\r?\n/).filter(l=>l.trim()).slice(1,501).map(l=>(l.match(/("([^"]|"")*"|[^,]*)(,|$)/g)||[]).map(c=>c.replace(/,$/,'').replace(/^"|"$/g,'').replace(/""/g,'"')));closeM();toast(csv.length+' rows loaded')}
-function act(k){const E=sel.map(i=>D.els[i]);
- if(k==='multi'){multi=!multi;sel=[]}
- else if(k==='undo')return hist(undoS,redoS);else if(k==='redo')return hist(redoS,undoS);
- else if(k==='dark')D.dark=!D.dark;else if(k==='move')nudge=!nudge;
- else if(!E.length){toast('Select an item first');return}
- else{keep();
-  if(k==='lock')E.forEach(e=>e.lock=!e.lock);
-  if(k==='red')E.forEach(e=>e.red=!e.red);
-  if(k==='bold')E.forEach(e=>e.bold=!e.bold);
-  if(k==='big'||k==='small')E.forEach(e=>{const f=k==='big'?1.1:1/1.1;e.w*=f;e.h*=f});
-  if(k==='copy'){D.els.push(...E.map(e=>({...e,x:e.x+1,y:e.y+1,lock:false})));sel=[D.els.length-1]}
-  if(k==='del'){D.els=D.els.filter((e,i)=>!sel.includes(i));sel=[]}}
- render()}
-function mv(dx,dy){keep();sel.forEach(i=>{const e=D.els[i];if(!e.lock){e.x+=dx;e.y+=dy}});draw()}
-function edit(v){D.els[sel[0]].v=v;draw()}
-const edW=()=>Math.min(innerWidth-40,420,(innerHeight*.34)*D.w/D.h)*zoom;
-function draw(){const e=$('lbed');if(e){const W=edW();e.innerHTML=lbSvg(csv[0],D,W,W*D.h/D.w,true)}}
-function lbDown(ev){const t=ev.target,i=t.getAttribute('data-i');if(i===null){if(sel.length){sel=[];render()}return}ev.preventDefault();const n=+i;
- if(!sel.includes(n)){sel=multi?[...sel,n]:[n];render()}
- const u=D.w/edW();drag={r:t.getAttribute('data-r'),x:ev.clientX,y:ev.clientY,u,base:sel.map(j=>({...D.els[j]})),was:JSON.stringify(D.els)}}
-window.addEventListener('pointermove',ev=>{if(!drag)return;const dx=(ev.clientX-drag.x)*drag.u,dy=(ev.clientY-drag.y)*drag.u;if(!drag.moved&&Math.hypot(dx,dy)<.4)return;if(!drag.moved){undoS.push(drag.was);redoS=[];drag.moved=true}
- sel.forEach((j,k)=>{const e=D.els[j],b=drag.base[k];if(e.lock)return;if(drag.r){e.w=Math.max(2,b.w+dx);e.h=Math.max(1,b.h+dy)}else{e.x=b.x+dx;e.y=b.y+dy}});draw()});
-['pointerup','pointercancel'].forEach(n=>window.addEventListener(n,()=>drag=null));
-function lbSet(k,v){D[k]=v;const y=$('main').scrollTop;render();$('main').scrollTop=y}
-function prSet(k,v){S.shop.lbl2={...LB(),[k]:v};save()}
-function lbNext(){if(!(D.w>=10&&D.h>=10)){toast('Enter width and height');return}lbStep=2;sel=[];render()}
-function lbOpen(i){D=JSON.parse(JSON.stringify(S.shop.lbls[i]));undoS=[];redoS=[];lbNext()}
-function lbRemove(i){if(confirm('Delete this saved label?')){S.shop.lbls.splice(i,1);save();render()}}
-function lbSave(){const n=D.name||prompt('Label name','My label');if(!n)return;D.name=n;const l=S.shop.lbls||(S.shop.lbls=[]),i=l.findIndex(x=>x.name===n),c=JSON.parse(JSON.stringify(D));i<0?l.push(c):l[i]=c;save();toast('Saved');render()}
-function lbClear(){keep();D.els=[];sel=[];closeM()}
-function lbMenu(){sheet('Options','<button class="btn sec" onclick="lbClear()">Clear label</button>')}
-function lbSettings(){const o=LB(),n=(k,l)=>`<label>${l}</label><input type="number" value="${o[k]}" onchange="prSet('${k}',+this.value||0)">`,s=(k,l,a)=>`<label>${l}</label><select onchange="prSet('${k}',this.value)">${a.map(([v,t])=>`<option value="${v}" ${o[k]===v?'selected':''}>${t}</option>`).join('')}</select>`;
- sheet('Settings',n('copies','Copies')+s('lang','Bluetooth mode',[['tspl','Sticker (label mode)'],['esc','Plain roll (receipt mode)']])+n('tgap','Gap between stickers (mm)')+n('dens','Darkness (1–15)')+n('ox','Move right / left (mm)')+n('oy','Move down / up (mm)')+s('paper','Browser print paper',[['roll','Label roll'],['a4','A4 sheet']]))}
-function labels(){if(lbStep===2)return editor();const k=Math.min(240/D.w,140/D.h)||1,
- num_=(f,l)=>`<div class="lbpill">${l}<input type="number" inputmode="numeric" value="${D[f]}" onchange="lbSet('${f}',Math.min(200,Math.max(10,+this.value||20)))">(mm)</div>`,
- step=(f,l,a,b)=>`<div class="row"><span>${l}</span><div class="qty"><button onclick="lbSet('${f}',Math.max(${a},D.${f}-1))">−</button><b>${D[f]}</b><button onclick="lbSet('${f}',Math.min(${b},D.${f}+1))">＋</button></div></div>`,
- pick=(f,a)=>a.map(([v,i])=>`<button class="lbic ${D[f]===v?'on':''}" onclick="lbSet('${f}',${typeof v==='string'?`'${v}'`:v})">${i}</button>`).join('');
- return `<div class="lbx"><div class="row"><button class="btn sm sec" onclick="go('home')">‹</button><b>New Label</b><span style="width:36px"></span></div>
- <div class="card" style="display:flex;justify-content:center">${lbSvg(null,D,D.w*k,D.h*k)}</div>
- <div class="card"><input placeholder="Label Name" value="${esc(D.name)}" oninput="D.name=this.value"><div class="row">${num_('w','W:')}×${num_('h','H:')}</div>
- <div class="lbpre">${[[40,20],[40,30],[48,30],[48,40],[48,60]].map(([w,h])=>`<button class="${D.w===w&&D.h===h?'on':''}" onclick="D.w=${w};lbSet('h',${h})">${w}×${h}</button>`).join('')}</div></div>
- <div class="card row"><span>Print Direction:</span><div class="lbpre" style="display:flex">${[0,90,180].map(a=>`<button class="${D.rot===a?'on':''}" onclick="lbSet('rot',${a})">${a}°</button>`).join('')}</div></div>
- <div class="card">${step('cols','Print Columns:',1,4)}${step('gap','Left-Right Spacing:',0,20)}</div>
- <div class="card"><div class="row"><span>Label Type:</span><div>${pick('shape',[['rect','□'],['round','▢'],['circle','○']])}</div></div><div class="row"><span>Border/Background:</span><div>${pick('bg',[[0,'∅'],[1,'▨'],[2,'⊞']])}</div></div></div>
- <button class="btn" onclick="lbNext()">Next</button>
- ${(S.shop.lbls||[]).map((l,i)=>`<div class="card row"><b onclick="lbOpen(${i})">${esc(l.name)} · ${l.w}×${l.h}</b><button class="btn sm del" onclick="lbRemove(${i})">Delete</button></div>`).join('')}</div>`}
-function editor(){const W=edW(),H=W*D.h/D.w,mm=W/D.w,rule=n=>Array.from({length:Math.floor(n/10)+1},(_,i)=>`<i style="--p:${i*10*mm}px">${i*10}</i>`).join(''),e=sel.length===1&&D.els[sel[0]],
- b=(l,i,f,on)=>`<button class="${on?'on':''}" onclick="${f}"><span>${i}</span>${l}</button>`;
- return `<div class="lbx lbfull"><div class="lbhead"><button onclick="lbStep=1;render()">‹</button><div><b>${esc(D.name||'Untitled')}</b><small>${D.w}×${D.h}mm</small></div><button onclick="zoom=zoom>=2?1:zoom+.5;render()">${zoom.toFixed(1)}x</button><button onclick="lbMenu()">⋮</button></div>
- <div class="lbstage"><div style="width:${W}px;margin:auto"><div class="lbrx" style="--s:${mm}px">${rule(D.w)}</div><div style="position:relative"><div class="lbry" style="--s:${mm}px;height:${H}px">${rule(D.h)}</div><div id="lbed" onpointerdown="lbDown(event)">${lbSvg(csv[0],D,W,H,true)}</div></div></div></div>
- ${e?`<div class="lbsel">${['text','bar','qr'].includes(e.t)?`<textarea rows="1" oninput="edit(this.value)">${esc(e.v)}</textarea>`:''}${[['bold','B'],['small','A−'],['big','A＋'],['copy','⧉'],['del','🗑']].map(([k,l])=>`<button onclick="act('${k}')">${l}</button>`).join('')}</div>`:''}
- ${nudge?`<div class="lbsel">${[['←',-.5,0],['↑',0,-.5],['↓',0,.5],['→',.5,0]].map(([l,x,y])=>`<button onclick="mv(${x},${y})">${l}</button>`).join('')}</div>`:''}
- <div class="lbbar">${b(multi?'Multiple':'Single','☑',"act('multi')",multi)+b('Undo','↶',"act('undo')")+b('Redo','↷',"act('redo')")+b('Lock','🔒',"act('lock')",e&&e.lock)+b('Two-color','◧',"act('red')",e&&e.red)+b('dark mode','🅰',"act('dark')",D.dark)+b('move','⇅',"act('move')",nudge)}</div>
- <div class="lbgrid">${[['text','Text','T'],['bar','Bar Code','▥'],['qr','QR Code','▦'],['shape','Graphics','△'],['pic','Picture','🖼'],['mat','Material','❖'],['icon','Icons','☺'],['line','Line','☰'],['table','Table','⊞'],['time','Timer','1:23'],['sym','Symbols','#'],['xl','Excel','X']].map(([k,l,i])=>b(l,i,`tool('${k}')`)).join('')}</div>
- <div class="lbfoot">${b('Save','💾','lbSave()')}<button class="lbprint" onclick="lbAsk()" aria-label="Print">🖨</button>${b('Settings','⚙','lbSettings()')}</div></div>`}
-function lbAsk(){sheet('Print',`<button class="btn" onclick="closeM();lbBT()">Bluetooth printer</button><br><br><button class="btn sec" onclick="closeM();lbPrint()">USB / browser / A4</button>`)}
-function lbRows(){const o=LB(),data=csv.length?csv:[null],all=data.flatMap(r=>Array(Math.max(1,Math.min(500,o.copies))).fill(r)),rows=[];for(let i=0;i<all.length;i+=D.cols)rows.push(all.slice(i,i+D.cols));return rows}
-function lbPage(row){const W=D.cols*D.w+(D.cols-1)*D.gap,H=D.h,side=D.rot===90,pw=side?H:W,ph=side?W:H,t=side?`translate(${H} 0) rotate(90)`:D.rot===180?`translate(${W} ${H}) rotate(180)`:'';
- return {w:pw,h:ph,svg:(a,b)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${pw} ${ph}" width="${a}" height="${b}"><rect width="${pw}" height="${ph}" fill="#fff"/><g transform="${t}">${row.map((r,i)=>`<g transform="translate(${i*(D.w+D.gap)} 0)">${lbSvg(r,D,D.w,D.h)}</g>`).join('')}</g></svg>`}}
-function lbPrint(){const o=LB(),rows=lbRows();let st=$('pgst');if(!st){st=document.createElement('style');st.id='pgst';document.head.appendChild(st)}const a=$('printarea');
- if(o.paper==='a4'){st.textContent='@page{size:A4;margin:8mm}';a.style.width='auto';a.innerHTML=`<div style="display:flex;flex-wrap:wrap;gap:${D.gap}mm">${rows.flat().map(r=>`<div class="lbc">${lbSvg(r,D,D.w+'mm',D.h+'mm')}</div>`).join('')}</div>`}
- else{const P=lbPage([]);st.textContent=`@page{size:${P.w}mm ${P.h}mm;margin:0}`;a.style.width=P.w+'mm';a.innerHTML=rows.map(r=>`<div class="lbpg" style="width:${P.w}mm;height:${P.h}mm">${lbPage(r).svg(P.w+'mm',P.h+'mm')}</div>`).join('')}
- setTimeout(()=>window.print(),80)}
-// label-mode (TSPL) job: the printer finds the gap, so each print starts on a sticker
-function tsplJob(bm,o,n){const P=lbPage([]),enc=t=>[...new TextEncoder().encode(t)],x=Math.round(o.ox*8),y=Math.round(o.oy*8);
- return [...enc(`SIZE ${P.w} mm,${P.h} mm\r\nGAP ${o.tgap} mm,0 mm\r\nDENSITY ${o.dens}\r\nDIRECTION 0\r\nREFERENCE ${Math.max(0,x)},${Math.max(0,y)}\r\nSHIFT ${Math.min(0,y)}\r\nCLS\r\nBITMAP 0,0,${bm.wb},${bm.ph},0,`),...bm.data.map(v=>~v&255),...enc(`\r\nPRINT 1,${n}\r\n`)]}
-function lbRaster(row,o){const P=lbPage(row);return new Promise((res,rej)=>{const mx=S.shop.paper===58?384:576,pw=Math.min(Math.round(P.w*8),o.lang==='tspl'?832:mx),ph=Math.round(pw*P.h/P.w),im=new Image();
- im.onload=()=>{try{const cv=document.createElement('canvas');cv.width=pw;cv.height=ph;const cx=cv.getContext('2d',{willReadFrequently:true});cx.fillStyle='#fff';cx.fillRect(0,0,pw,ph);cx.drawImage(im,0,0,pw,ph);
-  const d=cx.getImageData(0,0,pw,ph).data,wb=Math.ceil(pw/8),out=[27,97,1,29,118,48,0,wb&255,wb>>8,ph&255,ph>>8];
-  for(let y=0;y<ph;y++)for(let bx=0;bx<wb;bx++){let v=0;for(let k=0;k<8;k++){const x=bx*8+k;if(x<pw){const i=(y*pw+x)*4;if(d[i]*.3+d[i+1]*.59+d[i+2]*.11<160)v|=128>>k}}out.push(v)}
-  out.push(27,97,0,27,74,30);res(o.lang==='tspl'?{wb,ph,data:out.slice(11,11+wb*ph)}:out)}catch(e){rej(e)}};im.onerror=rej;
- im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(P.svg(pw+'px',ph+'px'))})}
-async function prRaw(b){try{await prEnsure()}catch(e){toast('Printer not connected. Open Printer from the main menu.');return false}
- try{for(let i=0;i<b.length;i+=100){const c=new Uint8Array(b.slice(i,i+100));if(pr.ch.properties.writeWithoutResponse)await pr.ch.writeValueWithoutResponse(c);else await pr.ch.writeValue(c);await new Promise(r=>setTimeout(r,40))}return true}catch(e){toast('Print failed');return false}}
-async function lbBT(){const o=LB(),rows=lbRows(),tspl=o.lang==='tspl',same=(a,b)=>a.length===b.length&&a.every((v,i)=>v===b[i]);let n=0;if(!tspl&&!await prRaw([27,64]))return;
- for(let r=0;r<rows.length;){let c=1;if(tspl)while(r+c<rows.length&&same(rows[r],rows[r+c]))c++;
-  let b;try{b=await lbRaster(rows[r],o)}catch(e){toast('Could not make label');return}
-  if(!await prRaw(tspl?tsplJob(b,o,c):b))return;r+=c;n+=c;if(rows.length>1)toast('Printed '+n+' of '+rows.length)}
- toast('Labels sent to printer')}
 function closeM(){$('modal').innerHTML='';render()}
 function markP(no){const s=S.sales.find(x=>x.no===no);s.prints++;save()}
 function copyR(no){const s=S.sales.find(x=>x.no===no);markP(no);const t=receiptText(s);
@@ -742,11 +755,11 @@ const invSum=()=>({sv:S.products.reduce((s,p)=>s+p.sell*p.stock,0),cv:S.products
 function invOpen(v){invRep=v;invF='all';invQ='';render();$('main').scrollTop=0}
 function invSet(f){invF=f;const y=$('main').scrollTop;render();$('main').scrollTop=y}
 function inventory(){
- const {sv,cv}=invSum(),n=S.products.length,hid=profHidden();
+ const {sv,cv}=invSum(),n=firstOfGroup(S.products).length,hid=profHidden();
  const search=`<div class="scanrow"><input id="iq" placeholder="Search name or article / barcode number" value="${esc(invQ)}" oninput="invQ=this.value;invList()"><button class="btn sm" onclick="camScan(invScan)">Scan</button></div>`;
- const chips=`<div class="chips">${[['all','All'],['in','In stock'],['low','Low stock'],['out','Out / Oversold']].map(([k,t])=>`<div class="chip ${invF===k?'on':''}" onclick="invSet('${k}')">${t} (${S.products.filter(p=>k==='all'||stk(p)===k).length})</div>`).join('')}</div>`;
+ const chips=`<div class="chips">${[['all','All'],['in','In stock'],['low','Low stock'],['out','Out / Oversold']].map(([k,t])=>`<div class="chip ${invF===k?'on':''}" onclick="invSet('${k}')">${t} (${firstOfGroup(S.products).filter(p=>k==='all'||gStk(p)===k).length})</div>`).join('')}</div>`;
  const list=`${search}${chips}<div id="il">${invHtml(invFind())}</div>`;
- if(!invRep)return `<div class="top"><h1>Inventory</h1><button class="btn sm" onclick="editP()">＋ Add</button></div>
+ if(!invRep)return `<div class="top"><h1>Inventory</h1><button class="btn sm" onclick="newP()">＋ Add</button></div>
  <div class="grid igrid3"><div class="card s1"><div class="mute">Products</div><b>${n}</b></div><div class="card s2"><div class="mute">Sell value</div><b>${money(sv)}</b></div><div class="card s3"><div class="mute">Cost value</div><b>${money(cv)}</b></div></div>
  <div class="card irep" tabindex="0" onclick="invOpen(true)"><div><b>Inventory report</b><div class="mute">Stock, sell/cost value, margin &amp; oversold</div></div><b>›</b></div>${list}`;
  const m=sv-cv,units=S.products.reduce((s,p)=>s+p.stock,0);
@@ -754,17 +767,70 @@ function inventory(){
  <div class="card imar"><small>OVERALL STOCK MARGIN</small><div class="big">${hid?'•••••••':money(m)}</div>${!hid&&sv>0?`<span class="tag">${(m/sv*100).toFixed(1)}% of sell value</span>`:''}<div class="mute"><a href="#" onclick="profTap();return false">${hid?'Show margin':'Hide margin'}</a></div></div>
  <div class="grid" style="margin-bottom:10px">${invBox('PRODUCTS',n)}${invBox('UNITS ON HAND',units)}${invBox('SELL VALUE',money(sv))}${invBox('COST VALUE',money(cv))}</div>${list}`
 }
-function invHtml(l){const hid=profHidden();return l.length?l.map(p=>{const t=stk(p),m=p.sell-p.cost;return `<div class="card icard" onclick="editP('${p.id}')"><div class="iav">${esc(String(p.name).trim().slice(0,2).toUpperCase())}</div><div class="imain"><div class="row"><b>${esc(p.name)}</b><b>${p.stock}</b></div>${p.barcode?`<div class="mute">${esc(p.barcode)}</div>`:''}<div class="igr">${invBox('SELL',money(p.sell))}${invBox('COST',money(p.cost))}${invRep?invBox('UNIT MARGIN',hid?'••••':money(m))+invBox('STOCK MARGIN',hid?'••••':money(m*p.stock)):''}</div><span class="ist ${t}">${t==='in'?'✓ '+p.stock+' in stock':t==='low'?'Low stock: '+p.stock:p.stock<0?'Oversold: '+p.stock:'Out of stock'}</span></div></div>`}).join(''):`<div class="empty">${S.products.length?'No matching products.':'No products. Tap Add to create one.'}</div>`}
+function invHtml(l){const hid=profHidden();return l.length?firstOfGroup(l).map(p=>{if(p.group){const g=gOf(p.id),u=g.reduce((n,x)=>n+x.stock,0);return `<div class="card icard" onclick="editP('${p.id}')"><div class="iav">${esc(p.group.slice(0,2).toUpperCase())}</div><div class="imain"><div class="row"><b>${esc(p.group)}</b><b>${u}</b></div>${p.barcode?`<div class="mute">${esc(p.barcode)}</div>`:''}<div class="igr">${invBox('SELL',money(p.sell))}${invBox('COST',money(p.cost))}${invRep?invBox('UNIT MARGIN',hid?'••••':money(p.sell-p.cost))+invBox('STOCK MARGIN',hid?'••••':money((p.sell-p.cost)*u)):''}</div>${gBoxes(g)}</div></div>`}const t=stk(p),m=p.sell-p.cost;return `<div class="card icard" onclick="editP('${p.id}')"><div class="iav">${esc(String(p.name).trim().slice(0,2).toUpperCase())}</div><div class="imain"><div class="row"><b>${esc(p.name)}</b><b>${p.stock}</b></div>${p.barcode?`<div class="mute">${esc(p.barcode)}</div>`:''}<div class="igr">${invBox('SELL',money(p.sell))}${invBox('COST',money(p.cost))}${invRep?invBox('UNIT MARGIN',hid?'••••':money(m))+invBox('STOCK MARGIN',hid?'••••':money(m*p.stock)):''}</div><span class="ist ${t}">${t==='in'?'✓ '+p.stock+' in stock':t==='low'?'Low stock: '+p.stock:p.stock<0?'Oversold: '+p.stock:'Out of stock'}</span></div></div>`}).join(''):`<div class="empty">${S.products.length?'No matching products.':'No products. Tap Add to create one.'}</div>`}
 function invList(){$('il').innerHTML=invHtml(invFind())}
 function invScan(v){v=(v||'').trim();if(!v)return;invQ=v;const e=$('iq');if(e){e.value=v;invList()}
  if(!S.products.some(p=>String(p.barcode||'').toLowerCase()===v.toLowerCase()))toast('No product with barcode '+v)}
-function invFind(){const q=invQ.trim().toLowerCase();return S.products.filter(p=>(invF==='all'||stk(p)===invF)&&(p.name+' '+(p.barcode||'')).toLowerCase().includes(q))}
+function invFind(){const q=invQ.trim().toLowerCase();return S.products.filter(p=>(invF==='all'||gStk(p)===invF)&&(p.name+' '+(p.barcode||'')).toLowerCase().includes(q))}
+const CATS={General:[],Clothing:[['Colour','Black, White, Beige'],['Size','S, M, L, XL, XXL']],Shoes:[['Colour','Black, Brown, White'],['Size','39, 40, 41, 42, 43, 44']],Perfumes:[['Size','30ml, 50ml, 100ml'],['Fragrance','']],Cosmetics:[['Shade',''],['Colour',''],['Size',''],['Brand','']],Electronics:[['Model',''],['Storage',''],['Colour',''],['Specification','']]};
+let ptype='simple';
+const gOf=id=>{const p=S.products.find(x=>x.id===id);return !p?[]:p.group?S.products.filter(x=>x.group===p.group):[p]};
+const vCol=p=>Object.entries(p.attrs||{}).filter(a=>a[0]!=='Size').map(a=>a[1]).join(' / ');
+const vSize=p=>(p.attrs||{}).Size||'';
+const byCol=l=>l.reduce((m,p)=>((m[vCol(p)]=m[vCol(p)]||[]).push(p),m),{});
+const gStk=p=>p.group?stk({...p,stock:gOf(p.id).reduce((n,x)=>n+x.stock,0)}):stk(p);
+const firstOfGroup=l=>{const seen=new Set();return l.filter(p=>!p.group||(!seen.has(p.group)&&seen.add(p.group)))};
+const splitSizes=v=>v.split(/[\s,،]+/).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i);
+const vbox='display:inline-block;min-width:54px;text-align:center;border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin:0 6px 6px 0;background:var(--card)';
+function gBoxes(l){return Object.entries(byCol(l)).map(([c,v])=>{const have=v.filter(p=>p.stock>0);return have.length?`<div style="margin-top:8px"><b>${esc(c)}</b><div>${have.map(p=>`<span style="${vbox}"><b>${esc(vSize(p)||'Qty')}</b><div class="mute">${p.stock} pcs</div></span>`).join('')}</div></div>`:''}).join('')}
+function pick(id){const l=gOf(id);if(l.length<2){(bmode==='ret'?addRet:addCart)(id);return}
+ const left=p=>p.stock-((cart.find(c=>c.id===p.id)||{}).qty||0);
+ $('modal').innerHTML=`<div class="modal" style="align-items:center;padding:14px" onclick="if(event.target===this){closeM()}"><div class="sheet" style="border-radius:18px;max-height:80%"><div class="row"><b>${esc(l[0].group)}</b><button class="btn sm sec" onclick="closeM()">Close</button></div><div class="mute">Tap colour and size</div>
+ ${Object.entries(byCol(l)).map(([c,v])=>`<h2>${esc(c)}</h2><div>${v.map(p=>{const off=bmode!=='ret'&&left(p)<1;return `<button style="${vbox};${off?'opacity:.35':''}" ${off?'disabled':''} onclick="pickAdd('${p.id}')"><b>${esc(vSize(p)||'Add')}</b><div class="mute">${left(p)} left</div></button>`}).join('')}</div>`).join('')}</div></div>`}
+let gIds=[];
+function gEdit(id){const l=id?gOf(id):[],p=l[0]||{};gIds=l.map(x=>x.id);const typed=!id&&$('pn')?$('pn').value:'';
+ const inp=(i,t,v,type)=>`<label>${t}</label><input id="${i}" type="${type||'text'}" value="${esc(v??'')}">`;
+ $('modal').innerHTML=`<div class="modal"><div class="sheet"><div class="row"><b>${id?'Edit colours & sizes':'New product with colours / sizes'}</b><button class="btn sm sec" onclick="closeM()">Cancel</button></div>
+ ${inp('gn','Product name',p.group||typed)}<label>Barcode (same for all colours and sizes)</label><div class="scanrow"><input id="gb" value="${esc(p.barcode||'')}" placeholder="Scan or type"><button class="btn sm" onclick="camScan(v=>{$('gb').value=v})">Scan</button></div>
+ ${inp('gs','Sale price',p.sell,'number')}${inp('gc','Purchase price',p.cost,'number')}<div id="gcols"></div><button class="btn sec" onclick="gCol()">＋ Add another colour</button><button class="btn" style="margin-top:8px" onclick="gSave()">Save product</button>${id?'<button class="btn del" style="margin-top:8px" onclick="gDel()">Delete product</button>':''}</div></div>`;
+ if(id)Object.entries(byCol(l)).forEach(([c,v])=>gCol(c,v));else gCol()}
+function exList(){$('modal').innerHTML=`<div class="modal"><div class="sheet"><div class="row"><b>Add to existing product</b><button class="btn sm sec" onclick="closeM()">Cancel</button></div><div class="scanrow" style="margin-top:10px"><input id="xq" placeholder="Name or barcode" autocomplete="off" oninput="exFind()"><button class="btn sm" onclick="camScan(v=>{$('xq').value=v;exFind(true)})">Scan</button></div><div id="xl"></div></div></div>`;exFind()}
+function exFind(scan){const v=$('xq').value.trim().toLowerCase(),l=firstOfGroup(S.products.filter(p=>(p.name+' '+(p.barcode||'')).toLowerCase().includes(v)));
+ if(scan&&l.length===1){exAdd(l[0].id);return}
+ $('xl').innerHTML=l.map(p=>`<div class="card row" style="cursor:pointer;padding:10px 14px" onclick="exAdd('${p.id}')"><div><b>${esc(p.group||p.name)}</b><div class="mute">${esc(p.barcode||'')}</div></div><b>${gOf(p.id).reduce((n,x)=>n+x.stock,0)}</b></div>`).join('')||'<div class="empty">No product found.</div>'}
+function exAdd(id){const l=gOf(id),p=l[0],box=x=>`<span style="${vbox};width:88px"><b>${esc(vSize(x)||'Qty')}</b><div class="mute">now ${x.stock}</div><input class="ax" data-id="${x.id}" type="number" min="0" placeholder="+0" style="margin:4px 0 0;text-align:center"></span>`;
+ $('modal').innerHTML=`<div class="modal"><div class="sheet"><div class="row"><b>${esc(p.group||p.name)}</b><button class="btn sm sec" onclick="exList()">Back</button></div><div class="mute">Enter how many new pieces came</div>
+ ${p.group?Object.entries(byCol(l)).map(([c,v])=>`<h2>${esc(c)}</h2><div>${v.map(box).join('')}</div>`).join(''):box(p)}
+ <button class="btn" style="margin-top:8px" onclick="exSave()">Add stock</button>${p.group?`<button class="btn sec" style="margin-top:8px" onclick="gEdit('${p.id}')">Add new colour / size</button>`:''}</div></div>`}
+function exSave(){const e=[...document.querySelectorAll('.ax')].map(i=>[i.dataset.id,parseInt(i.value)||0]).filter(x=>x[1]>0);if(!e.length){toast('Enter how many to add');return}
+ e.forEach(([id,n])=>S.products.find(p=>p.id===id).stock+=n);save();closeM();toast('Stock added')}
+function gCol(c,v){const d=document.createElement('div');d.className='card gcol';
+ const q={};(v||[]).forEach(p=>splitSizes(vSize(p)||'-').forEach((s,i)=>q[s]=(q[s]||0)+(i?0:p.stock)));
+ d.innerHTML=`<label>Colour (one only, e.g. Black)</label><input class="gcl" value="${esc(c||'')}"><label>Sizes (e.g. 36 37 38 39)</label><input class="gsz" value="${esc(Object.keys(q).filter(s=>s!=='-').join(' '))}" oninput="gFill(this.closest('.gcol'))"><div class="gbx"></div>`;
+ d.q=q;$('gcols').appendChild(d);gFill(d)}
+function gFill(d){d.querySelectorAll('.gq').forEach(e=>d.q[e.dataset.s]=e.value);const s=splitSizes(d.querySelector('.gsz').value);
+ d.querySelector('.gbx').innerHTML=(s.length?s:['-']).map(x=>`<span style="${vbox};width:76px"><b>${esc(x==='-'?'Qty':x)}</b><input class="gq" data-s="${esc(x)}" type="number" min="0" value="${esc(d.q[x]??1)}" style="margin:4px 0 0;text-align:center"></span>`).join('')}
+function gSave(){const n=$('gn').value.trim(),bc=$('gb').value.trim();if(!n){toast('Enter a product name');return}
+ if(S.products.some(p=>!gIds.includes(p.id)&&((p.group||p.name)===n||(bc&&p.barcode===bc)))){toast('This name or barcode is already used');return}
+ const old=S.products.filter(p=>gIds.includes(p.id)),out=[],seen=new Set(),cat=(old[0]||{}).cat||($('pcat')?$('pcat').value:'Shoes');
+ for(const d of document.querySelectorAll('.gcol')){const c=d.querySelector('.gcl').value.trim();
+  for(const e of d.querySelectorAll('.gq')){const s=e.dataset.s==='-'?'':e.dataset.s;if(!c&&!s)continue;
+   if(seen.has(c+'|'+s)){toast('Same colour and size entered twice');return}seen.add(c+'|'+s);
+   const o=old.find(p=>vCol(p)===c&&vSize(p)===s),attrs={};if(c)attrs.Colour=c;if(s)attrs.Size=s;
+   out.push({id:o?o.id:'p'+Date.now()+'_'+out.length,name:n+' - '+[c,s].filter(Boolean).join(' / '),group:n,attrs,cat,barcode:bc,sell:+$('gs').value||0,cost:+$('gc').value||0,stock:parseInt(e.value)||0})}}
+ if(!out.length){toast('Enter a colour or size');return}
+ const at=S.products.findIndex(p=>gIds.includes(p.id)),rest=S.products.filter(p=>!gIds.includes(p.id));rest.splice(at<0?0:at,0,...out);S.products=rest;cart=cart.filter(i=>rest.some(p=>p.id===i.id));save();closeM();render();toast('Product saved')}
+function gDel(){if(!confirm('Delete this product with all colours and sizes?'))return;S.products=S.products.filter(p=>!gIds.includes(p.id));cart=cart.filter(i=>!gIds.includes(i.id));save();closeM();render()}
+const catSel=c=>`<label>Category</label><select id="pcat">${Object.keys(CATS).map(k=>`<option ${k===c?'selected':''}>${k}</option>`).join('')}</select>`;
+function newP(){ptype='simple';editP()}
 function editP(id){const p=S.products.find(x=>x.id===id)||{name:'',sell:'',cost:'',stock:''};
+ if(p.group){gEdit(id);return}
  $('modal').innerHTML=`<div class="modal" onclick="if(event.target===this)closeM()"><div class="sheet"><div class="row"><b>${id?'Edit product':'New product'}</b><button class="btn sm sec" onclick="closeM()">Cancel</button></div><br>
- <label>Name or code</label><input id="pn" value="${esc(p.name)}"><label>Barcode</label><div class="scanrow"><input id="pb" value="${esc(p.barcode||'')}" placeholder="Scan or type" onkeydown="if(event.key==='Enter')event.preventDefault()"><button class="btn sm" onclick="camScan(v=>{$('pb').value=v})">Scan</button></div><label>Sell price</label><input id="ps" type="number" value="${p.sell}"><label>Cost price</label><input id="pc" type="number" value="${p.cost}"><label>Stock quantity</label><input id="pq" type="number" value="${p.stock}">
- <button class="btn" onclick="saveP('${id||''}')">Save product</button>${id?`<br><br><button class="btn del" onclick="delP('${id}')">Delete product</button>`:''}</div></div>`}
+ ${id?'':`<div class="chips" style="flex-wrap:wrap"><div class="chip on" id="tS" >Simple product</div><div class="chip" id="tV" onclick="gEdit('')">Variable product</div><div class="chip" onclick="exList()">Existing product</div></div>`}${catSel(p.cat||'General')}<label>Name or code</label><input id="pn" value="${esc(p.name)}">
+ <div id="simp"><label>Barcode / SKU</label><div class="scanrow"><input id="pb" value="${esc(p.barcode||'')}" placeholder="Scan or type" onkeydown="if(event.key==='Enter')event.preventDefault()"><button class="btn sm" onclick="camScan(v=>{$('pb').value=v})">Scan</button></div><label>Sell price</label><input id="ps" type="number" value="${p.sell}"><label>Cost price</label><input id="pc" type="number" value="${p.cost}"><label>Stock quantity</label><input id="pq" type="number" value="${p.stock}">
+ <button class="btn" onclick="saveP('${id||''}')">Save product</button></div>${id?`<br><br><button class="btn del" onclick="delP('${id}')">Delete product</button>`:''}</div></div>`}
 function saveP(id){const n=$('pn').value.trim();if(!n){toast('Enter a product name');return}
- const d={name:n,barcode:$('pb').value.trim(),sell:+$('ps').value||0,cost:+$('pc').value||0,stock:parseInt($('pq').value)||0};
+ const d={name:n,cat:$('pcat').value,barcode:$('pb').value.trim(),sell:+$('ps').value||0,cost:+$('pc').value||0,stock:parseInt($('pq').value)||0};
  if(id)Object.assign(S.products.find(x=>x.id===id),d);else S.products.unshift({id:'p'+Date.now(),...d});
  save();closeM();toast('Product saved')}
 function delP(id){if(!confirmDel){confirmDel=1;toast('Tap Delete again to confirm');setTimeout(()=>confirmDel=0,3000);return}confirmDel=0;S.products=S.products.filter(x=>x.id!==id);save();closeM()}
